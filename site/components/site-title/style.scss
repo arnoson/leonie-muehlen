@@ -1,0 +1,16 @@
+.site-title {
+  --width: 12;
+  --height: 3;
+
+  display: block;
+  position: sticky;
+  top: 0;
+  padding: 1rem;
+  font-size: 2em;
+  text-decoration: none;
+  grid-column-end: span var(--width);
+  grid-row-end: span var(--height);
+
+  width: calc(var(--cell-size) * var(--width));
+  height: calc(var(--cell-size) * var(--height));
+}

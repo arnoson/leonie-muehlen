@@ -1,0 +1,1 @@
+<div id="progress" data-simple-permanent></div>

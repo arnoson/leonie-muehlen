@@ -1,0 +1,1 @@
+<main class="masonry"><?= $slot ?></main>

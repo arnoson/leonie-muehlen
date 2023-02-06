@@ -1,0 +1,7 @@
+title: Projekt
+
+sections:
+  files:
+    type: files
+    label: Bilder
+    layout: cards

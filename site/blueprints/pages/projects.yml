@@ -1,0 +1,7 @@
+title: Projekte
+
+sections:
+  pages:
+    type: pages
+    label: Projekte
+    template: project

@@ -1,0 +1,25 @@
+{
+  "name": "kirby-vite-basic-kit",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "author": "arnoson",
+  "license": "MIT",
+  "devDependencies": {
+    "@prettier/plugin-php": "^0.19.2",
+    "@types/node": "^18.11.9",
+    "concurrently": "^7.1.0",
+    "prettier": "^2.8.0",
+    "sass": "^1.56.0",
+    "vite": "^3.2.5",
+    "vite-plugin-kirby": "^0.1.0"
+  },
+  "dependencies": {
+    "@very-simple/components": "^0.3.0",
+    "@very-simple/links": "^0.2.2",
+    "loadeer": "^2.1.0"
+  }
+}

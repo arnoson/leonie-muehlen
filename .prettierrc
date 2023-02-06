@@ -1,0 +1,13 @@
+{
+  "singleQuote": true,
+  "semi": false,
+  "tabWidth": 2,
+  "overrides": [
+    {
+      "files": "*.scss",
+      "options": {
+        "printWidth": 120
+      }
+    }
+  ]
+}

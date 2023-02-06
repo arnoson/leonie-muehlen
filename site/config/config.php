@@ -1,0 +1,3 @@
+<?php return [
+  'slugs' => 'de',
+];

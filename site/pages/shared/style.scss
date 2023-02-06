@@ -1,0 +1,27 @@
+@import './style/reset.scss';
+
+:root {
+  --max-image-width: 20;
+  --min-image-width: 10;
+
+  --max-padding-vertical: 5;
+  --max-padding-horizontal: 5;
+}
+
+html {
+  font-size: 1.4em;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+  background-color: rgb(255, 255, 253);
+  color: hsl(0deg 6% 42%);
+}
+
+body {
+  overflow-y: scroll;
+  font-family: Inter;
+}

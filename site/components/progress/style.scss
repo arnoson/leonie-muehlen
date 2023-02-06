@@ -1,0 +1,15 @@
+#progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: var(--simple-progress);
+  opacity: 0;
+  transition: width 300ms ease-out, opacity 300ms steps(1);
+  background-color: var(--color);
+}
+
+:root[data-simple-loading] #progress {
+  opacity: 1;
+  transition: opacity 0;
+}
