@@ -1,6 +1,6 @@
 <picture>
   <img
-    <?= attr($attr ?? null) ?>
+    <?= attr($attr ?? []) ?>
     style="--aspect-ratio: <?= $file->ratio() ?>;"
     alt="<?= $alt ?? '' ?>"
     <?php if ($lazy ?? true): ?>

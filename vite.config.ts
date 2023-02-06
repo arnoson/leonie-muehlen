@@ -9,7 +9,7 @@ export default defineConfig(({ mode }) => ({
     outDir: resolve(process.cwd(), 'public/dist'),
     emptyOutDir: true,
     rollupOptions: {
-      input: resolve(process.cwd(), 'site/pages/shared/script.ts'),
+      input: resolve(process.cwd(), 'site/scripts/index.ts'),
     },
   },
 

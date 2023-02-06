@@ -6,7 +6,7 @@ function resize() {
   var rem = parseFloat(getComputedStyle(root).fontSize)
   var width = document.body.clientWidth - 1 // - rem
   var columns = Math.max(minColumns, Math.floor(width / columnWidth))
-  var cellSize = width / columns
+  var cellSize = Math.floor(width / columns)
 
   root.style.setProperty('--columns', `${columns}`)
   root.style.setProperty('--cell-size', `${cellSize}px`)

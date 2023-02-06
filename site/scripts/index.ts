@@ -1,9 +1,9 @@
 import { mountComponents } from '@very-simple/components'
 import links from '@very-simple/links'
 import Loadeer from 'loadeer'
-import './style.scss'
-import.meta.glob('../../**/*.ts', { eager: true })
-import.meta.glob('../../**/*.scss', { eager: true })
+import '../styles/index.scss'
+import.meta.glob('../**/*.ts', { eager: true })
+import.meta.glob('../**/*.scss', { eager: true })
 
 const scrollPositions = new Map<string, number>()
 const loadeer = new Loadeer()

@@ -1,4 +1,4 @@
-  <?= vite()->js('site/pages/shared/script.ts') ?>
+  <?= vite()->js('site/scripts/index.ts') ?>
   </body>
 
   </html>

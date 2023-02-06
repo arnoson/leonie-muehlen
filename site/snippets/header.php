@@ -19,7 +19,7 @@ $template ??= $page->intendedTemplate(); ?>
     content="<?= $template ?>"
   >
   <title>Kirby Vite Basic</title>
-  <?= vite()->css('site/pages/shared/script.ts') ?>
+  <?= vite()->css('site/scripts/index.ts') ?>
   <?= js('assets/setup.js') ?>
 </head>
 

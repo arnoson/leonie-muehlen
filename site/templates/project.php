@@ -19,7 +19,7 @@
     qui</div>
   <?php foreach ($page->images() as $image): ?>
   <figure>
-    <?php component('picture', ['file' => $image]); ?>
+    <?php snippet('picture', ['file' => $image]); ?>
   </figure>
   <?php endforeach; ?>
 </main>
