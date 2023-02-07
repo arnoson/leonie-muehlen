@@ -1,0 +1,11 @@
+fields:
+  project:
+    type: pages
+    multiple: false
+    query: page('projekte').children
+    width: 1/2
+  group:
+    label: Mit nächsten Bild gruppieren
+    type: toggle
+    default: false
+    width: 1/2

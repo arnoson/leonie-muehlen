@@ -1,4 +1,4 @@
-<?php snippet('header'); ?>
+<?php layout() ?>
 
 <main class="project">
   <h2><?= $page->title() ?></h2>
@@ -23,5 +23,3 @@
   </figure>
   <?php endforeach; ?>
 </main>
-
-<?php snippet('footer'); ?>

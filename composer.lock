@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3c058b98c3a3e2026ccd0d728e60e07a",
+    "content-hash": "176b8da5d164ccd9a7cae454c897dbf3",
     "packages": [
         {
             "name": "arnoson/kirby-vite",
@@ -391,6 +391,58 @@
                 }
             ],
             "time": "2020-12-28T12:54:39+00:00"
+        },
+        {
+            "name": "getkirby/layouts",
+            "version": "2.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/getkirby/layouts.git",
+                "reference": "c181ebfe2b2adecece005ca269a2d685d944768a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/getkirby/layouts/zipball/c181ebfe2b2adecece005ca269a2d685d944768a",
+                "reference": "c181ebfe2b2adecece005ca269a2d685d944768a",
+                "shasum": ""
+            },
+            "require": {
+                "getkirby/cms": ">=3.9.0",
+                "getkirby/composer-installer": "^1.2.1",
+                "php": ">=8.0.0 <8.2.0"
+            },
+            "type": "kirby-plugin",
+            "extra": {
+                "installer-name": "layouts",
+                "kirby-cms-path": false
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Bastian Allgeier",
+                    "email": "bastian@getkirby.com"
+                }
+            ],
+            "description": "Kirby Layouts",
+            "homepage": "https://getkirby.com",
+            "keywords": [
+                "cms",
+                "components",
+                "kirby",
+                "layouts",
+                "slots",
+                "templates"
+            ],
+            "support": {
+                "email": "support@getkirby.com",
+                "forum": "https://forum.getkirby.com",
+                "issues": "https://github.com/getkirby/layouts/issues",
+                "source": "https://github.com/getkirby/layouts"
+            },
+            "time": "2023-01-17T13:38:47+00:00"
         },
         {
             "name": "laminas/laminas-escaper",

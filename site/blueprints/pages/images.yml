@@ -1,0 +1,7 @@
+title: Bilder
+
+sections:
+  files:
+    label: Dateien
+    layout: cards
+    template: project-image
