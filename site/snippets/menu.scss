@@ -1,3 +1,18 @@
 .menu {
-  background: yellow;
+  position: sticky;
+  top: 0;
+
+  font-weight: 400;
+  font-size: 36px;
+
+  ul {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    margin: 0;
+  }
+
+  a {
+    text-decoration: none;
+  }
 }

@@ -1,5 +1,5 @@
 <?php
-/** 
+/**
  * @var Kirby\Image\Image $image
  * @var Kirby\Cms\Page $project
  * */
@@ -8,7 +8,7 @@ $ratio = $image->ratio();
 $isPortrait = $image->orientation() === 'portrait';
 $scale = randomFloat(0, 1);
 
-$paddingTopScale =  randomFloat(0, 1);
+$paddingTopScale = randomFloat(0, 1);
 $paddingBottomScale = randomFloat(0, 1);
 $paddingLeftScale = randomFloat(0, 1);
 $paddingRightScale = randomFloat(0, 1);
@@ -22,7 +22,7 @@ $fullWidth = !$isPortrait && probability(0.1);
   class="<?= classList([
     'masonry-cell',
     // 'extra-space' => $extraSpace,
-    // 'full-width' => $fullWidth
+    // 'full-width' => $fullWidth,
   ]) ?>"
   style="<?= style([
     '--ratio' => $ratio,

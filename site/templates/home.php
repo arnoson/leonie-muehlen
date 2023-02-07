@@ -1,5 +1,6 @@
 <?php
 layout();
+snippet('menu');
 snippet('masonry', slots: true);
 
 $images = [];
