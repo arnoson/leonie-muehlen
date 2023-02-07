@@ -1,8 +1,7 @@
-<?php layout() ?>
-<?php snippet('masonry', slots: true); ?>
-<?php snippet('site-title'); ?>
-
 <?php
+layout();
+snippet('masonry', slots: true);
+
 $images = [];
 $group = null;
 
@@ -43,6 +42,6 @@ foreach ($images as $item) {
     addImage($item);
   }
 }
-?>
 
-<?php endsnippet(); // masonry ?>
+endsnippet(); // masonry
+?>
