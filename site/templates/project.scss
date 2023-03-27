@@ -1,0 +1,45 @@
+body[data-template='project'] {
+  main {
+    max-width: 1000px;
+    padding: var(--gap);
+  }
+
+  .close {
+    display: flex;
+    align-items: center;
+
+    svg {
+      display: block;
+      overflow: visible;
+      height: 1.4rem;
+    }
+
+    line {
+      stroke: var(--color);
+      vector-effect: non-scaling-stroke;
+      stroke-width: 3px;
+    }
+  }
+
+  .project-text {
+    width: 80%;
+    margin: var(--gap) 0;
+    margin-left: var(--gap);
+  }
+
+  .project-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--gap);
+  }
+
+  .project-gallery-image {
+    display: flex;
+    align-items: center;
+    img {
+      display: block;
+      max-width: 300px;
+      max-height: 300px;
+    }
+  }
+}

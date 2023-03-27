@@ -1,4 +1,5 @@
 @import './reset.scss';
+@import './utility.scss';
 
 @font-face {
   font-family: Inter;
@@ -12,10 +13,21 @@
 
   --max-padding-vertical: 5;
   --max-padding-horizontal: 5;
+
+  --gap: 1.5rem;
+
+  --color: hsl(0deg 6% 42%);
+  --bg: rgb(255, 255, 253);
+
+  --color: hsl(9deg 100% 59%);
+  // --bg: floralwhite;
+
+  --font-m: 1rem;
+  --font-xl: 28px;
 }
 
 html {
-  font-size: 1.4em;
+  font-size: 1.2em;
 }
 
 html,
@@ -23,11 +35,16 @@ body {
   margin: 0;
   width: 100%;
   min-height: 100%;
-  background-color: rgb(255, 255, 253);
-  color: hsl(0deg 6% 42%);
+  background-color: var(--bg);
+  color: var(--color);
 }
 
 body {
   overflow-y: scroll;
   font-family: Inter;
+}
+
+h1,
+h2 {
+  font-size: var(--font-xl);
 }

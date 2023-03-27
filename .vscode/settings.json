@@ -1,10 +1,11 @@
 {
   "editor.formatOnSave": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
-  // "html.format.wrapAttributes": "force-expand-multiline",
+  "html.format.wrapAttributes": "force-expand-multiline",
   "explorer.fileNesting.enabled": true,
   "explorer.fileNesting.patterns": {
     "*.php": "${capture}.js, ${capture}.ts, ${capture}.css, ${capture}.scss"
   },
-  "cSpell.words": ["endsnippet"]
+  "cSpell.words": ["endsnippet"],
+  "scss.lint.validProperties": ["vector-effect"]
 }

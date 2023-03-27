@@ -34,13 +34,15 @@ function addImage($image) {
 }
 
 shuffle($images);
-foreach ($images as $item) {
-  if (is_array($item)) {
-    foreach ($item as $image) {
-      addImage($image);
+for ($i = 0; $i < 10; $i++) {
+  foreach ($images as $item) {
+    if (is_array($item)) {
+      foreach ($item as $image) {
+        addImage($image);
+      }
+    } else {
+      addImage($item);
     }
-  } else {
-    addImage($item);
   }
 }
 
