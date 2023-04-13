@@ -1,6 +1,13 @@
+<?php layout('default', ['stickyHeader' => true]); ?>
+
 <?php
-layout();
+slot('header');
 snippet('menu');
+endslot();
+?>
+
+<?php
+slot();
 snippet('masonry', slots: true);
 
 $images = [];
@@ -34,17 +41,20 @@ function addImage($image) {
 }
 
 shuffle($images);
-for ($i = 0; $i < 10; $i++) {
-  foreach ($images as $item) {
-    if (is_array($item)) {
-      foreach ($item as $image) {
-        addImage($image);
-      }
-    } else {
-      addImage($item);
+// for ($i = 0; $i < 10; $i++) {
+foreach ($images as $item) {
+  if (is_array($item)) {
+    foreach ($item as $image) {
+      addImage($image);
     }
+  } else {
+    addImage($item);
   }
 }
+// }
 
 endsnippet(); // masonry
+endslot(); // default slot
+
+
 ?>

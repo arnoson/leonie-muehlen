@@ -2,8 +2,8 @@
   font-size: var(--font-m);
 }
 
-.font-xl {
-  font-size: var(--font-xl);
+.font-l {
+  font-size: var(--font-l);
 }
 
 .flex {
@@ -12,4 +12,13 @@
 
 .flex-1 {
   flex: 1;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+}
+
+.justify-end {
+  justify-content: flex-end;
 }

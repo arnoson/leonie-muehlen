@@ -5,8 +5,9 @@
   "license": "MIT",
   "require": {
     "getkirby/cms": "^3.9",
-    "arnoson/kirby-vite": "^3.0.0",
-    "getkirby/layouts": "^2.0"
+    "arnoson/kirby-vite": "^3.0",
+    "getkirby/layouts": "^2.0",
+    "arnoson/kirby-auto-srcset": "^2.0"
   },
   "config": {
     "allow-plugins": {

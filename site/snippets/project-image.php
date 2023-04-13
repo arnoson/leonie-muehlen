@@ -17,6 +17,7 @@ $extraSpace = $scale <= 0.8 && probability(0.1);
 $fullWidth = !$isPortrait && probability(0.1);
 ?>
 
+
 <div
   data-simple-component="project-image"
   class="<?= classList([
@@ -34,12 +35,11 @@ $fullWidth = !$isPortrait && probability(0.1);
   ]) ?>"
 >
   <a href="<?= $project->url() ?>">
-    <img
-      class="project-image masonry-cell-content"
-      data-src="<?= $image->url() ?>"
-      data-sizes="auto"
-      data-simple-permanent
-      data-lazyload
-    />
+    <?php snippet('picture', [
+      'file' => $image,
+      'attr' => [
+        'class' => ['project-image', 'masonry-cell-content'],
+      ],
+    ]); ?>
   </a>
 </div>

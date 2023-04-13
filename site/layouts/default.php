@@ -24,6 +24,14 @@ $template ??= $page->intendedTemplate(); ?>
   <?= vite()->js('site/scripts/index.ts', ['defer' => true]) ?>
 </head>
 
-<body data-template="<?= $template ?>"><?= $slot ?></body>
+<body data-template="<?= $template ?>" data-layout="default">
+  <?php if ($header = $slots->header()): ?>
+  <header class="header<?= e(
+    $stickyHeader ?? false,
+    ' sticky'
+  ) ?>"><?= $header ?></header>
+  <?php endif; ?>
+  <?= $slots->default() ?>
+</body>
 
 </html>

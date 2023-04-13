@@ -23,7 +23,7 @@
   // --bg: floralwhite;
 
   --font-m: 1rem;
-  --font-xl: 28px;
+  --font-l: 1.3rem;
 }
 
 html {
@@ -46,5 +46,5 @@ body {
 
 h1,
 h2 {
-  font-size: var(--font-xl);
+  font-size: var(--font-l);
 }

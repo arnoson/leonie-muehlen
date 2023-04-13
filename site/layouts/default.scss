@@ -1,0 +1,5 @@
+body[data-layout='default'] {
+  .header {
+    padding: calc(var(--gap) * 0.7) var(--gap);
+  }
+}

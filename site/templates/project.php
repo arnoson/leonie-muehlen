@@ -1,15 +1,19 @@
 <?php layout(); ?>
 
-<main class="project">
-  <div class="flex">
-    <h2 class="font-xl flex-1"><?= $page->title() ?></h2>
-    <a class="close" href="<?= page('home')->url() ?>">
+<?php slot('header'); ?>
+<nav class="flex font-l justify-end">
+  <a class="close" href="<?= page('home')->url() ?>">
     <svg viewBox="0 0 10 10">
       <line x1="0" y1="0" x2="10" y2="10" />
       <line x1="10" y1="0" x2="0" y2="10" />
     </svg>
   </a>
-  </div>
+</nav>
+<?php endslot(); ?>
+
+<?php slot(); ?>
+<main class="project">
+  <h2 class="flex-1"><?= $page->title() ?></h2>
   <div class="project-text">qui soluta consectetur dolorum et quasi iusto illum vitae iusto incidunt impedit aliquid
     iste
     facere et veniam
@@ -32,3 +36,4 @@
   <?php endforeach; ?>
   </div>
 </main>
+<?php endslot(); ?>
