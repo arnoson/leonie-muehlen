@@ -1,10 +1,9 @@
 import { mountComponents } from '@very-simple/components'
 import links from '@very-simple/links'
 import Loadeer from 'loadeer'
-import '../styles/index.scss'
+import './index.scss'
 
-import.meta.glob('../**/*.ts', { eager: true })
-import.meta.glob('../**/*.scss', { eager: true })
+import.meta.glob('./{layouts,templates,snippets}/*.{ts,scss}', { eager: true })
 
 const scrollPositions = new Map<string, number>()
 const loadeer = new Loadeer()
@@ -29,27 +28,6 @@ const init = () => {
       links.visit(href, { useCache: true })
     })
   })
-
-  const map = (
-    value: number,
-    inMin: number,
-    inMax: number,
-    outMin: number,
-    outMax: number
-  ) => ((value - inMin) * (outMax - outMin)) / (inMax - inMin) + outMin
-
-  // window.addEventListener('scroll', () => {
-  //   document.querySelectorAll<HTMLElement>('.project-image').forEach((el) => {
-  //     const { top } = el.getBoundingClientRect()
-  //     el.style.filter = `brightness(${map(
-  //       Math.max(0, Math.min(top, 100)),
-  //       0,
-  //       100,
-  //       20,
-  //       1
-  //     )})`
-  //   })
-  // })
 }
 
 links.on('visit', init)

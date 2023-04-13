@@ -1,7 +1,7 @@
 import { resolve } from 'node:path'
 import { defineConfig } from 'vite'
 import kirby from 'vite-plugin-kirby'
-import templateSugar from 'vite-plugin-kirby-template-sugar'
+import kirbyTemplateSugar from 'vite-plugin-kirby-template-sugar'
 
 export default defineConfig(({ mode }) => ({
   root: 'src',
@@ -11,10 +11,11 @@ export default defineConfig(({ mode }) => ({
   build: {
     outDir: resolve(process.cwd(), 'public/dist'),
     emptyOutDir: true,
-    rollupOptions: {
-      input: resolve(process.cwd(), 'src/index.ts'),
-    },
+    rollupOptions: { input: resolve(process.cwd(), 'src/index.ts') },
   },
 
-  plugins: [kirby({ watch: false }), templateSugar('**/*.kirby')],
+  plugins: [
+    kirby({ watch: false }),
+    kirbyTemplateSugar('**/*.kirby', { outDir: '../site' }),
+  ],
 }))

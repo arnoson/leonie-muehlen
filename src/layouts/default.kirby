@@ -19,9 +19,9 @@ $template ??= $page->intendedTemplate(); ?>
     content="<?= $template ?>"
   >
   <title>Kirby Vite Basic</title>
-  <?= vite()->css('site/scripts/index.ts') ?>
+  <?= vite()->css('index.ts') ?>
   <?= js('assets/setup.js') ?>
-  <?= vite()->js('site/scripts/index.ts', ['defer' => true]) ?>
+  <?= vite()->js('index.ts', ['defer' => true]) ?>
 </head>
 
 <body data-template="<?= $template ?>" data-layout="default">
