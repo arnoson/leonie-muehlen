@@ -4,13 +4,16 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "deploy": "npm run build && deploy"
   },
   "author": "arnoson",
   "license": "MIT",
   "devDependencies": {
     "@prettier/plugin-php": "^0.19.2",
     "@types/node": "^18.11.9",
+    "@very-simple/deploy": "^0.0.4",
+    "dotenv": "^16.0.3",
     "prettier": "^2.8.0",
     "sass": "^1.56.0",
     "vite": "^4.0.0",

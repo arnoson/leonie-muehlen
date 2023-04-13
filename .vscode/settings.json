@@ -4,7 +4,8 @@
   "html.format.wrapAttributes": "force-expand-multiline",
   "explorer.fileNesting.enabled": true,
   "explorer.fileNesting.patterns": {
-    "*.kirby": "${capture}.js, ${capture}.ts, ${capture}.css, ${capture}.scss"
+    "*.kirby": "${capture}.js, ${capture}.ts, ${capture}.css, ${capture}.scss",
+    "vite.config.ts": "deploy.config.ts"
   },
   "cSpell.words": ["endsnippet"],
   "scss.lint.validProperties": ["vector-effect"],
