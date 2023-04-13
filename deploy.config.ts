@@ -15,6 +15,7 @@ export default defineDeployConfig({
     '^public/media/',
     '^content/',
     '^storage/',
+    'robots.txt',
   ],
   excludeGlob: ['.*', '.*/'],
   include: ['.htaccess'],
