@@ -2,9 +2,9 @@
 node_modules/
 
 # Template Sugar
-/sites/layouts
-/sites/snippets
-/sites/templates
+/site/layouts
+/site/snippets
+/site/templates
 
 # Frontend
 /public/assets/
