@@ -14,7 +14,8 @@
     "prettier": "^2.8.0",
     "sass": "^1.56.0",
     "vite": "^4.0.0",
-    "vite-plugin-kirby": "^0.2.0"
+    "vite-plugin-kirby": "^0.2.0",
+    "vite-plugin-kirby-template-sugar": "^0.0.4"
   },
   "dependencies": {
     "@very-simple/components": "^0.5.0",

@@ -4,8 +4,11 @@
   "html.format.wrapAttributes": "force-expand-multiline",
   "explorer.fileNesting.enabled": true,
   "explorer.fileNesting.patterns": {
-    "*.php": "${capture}.js, ${capture}.ts, ${capture}.css, ${capture}.scss"
+    "*.kirby": "${capture}.js, ${capture}.ts, ${capture}.css, ${capture}.scss"
   },
   "cSpell.words": ["endsnippet"],
-  "scss.lint.validProperties": ["vector-effect"]
+  "scss.lint.validProperties": ["vector-effect"],
+  "files.associations": {
+    "*.kirby": "php"
+  }
 }

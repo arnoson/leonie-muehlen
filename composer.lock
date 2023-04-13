@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "88d8301fc473e6f82a3c64bff672ff68",
+    "content-hash": "36d3d0dcd3fc85df0d28e1e4a423ef11",
     "packages": [
         {
             "name": "arnoson/kirby-auto-srcset",
@@ -34,6 +34,39 @@
                 "source": "https://github.com/arnoson/kirby-auto-srcset/tree/v2.0.0"
             },
             "time": "2022-09-30T09:21:37+00:00"
+        },
+        {
+            "name": "arnoson/kirby-template-sugar",
+            "version": "0.0.4",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/arnoson/kirby-template-sugar.git",
+                "reference": "e9183a233cb368ba3f1445334196d78e1fd1533d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/arnoson/kirby-template-sugar/zipball/e9183a233cb368ba3f1445334196d78e1fd1533d",
+                "reference": "e9183a233cb368ba3f1445334196d78e1fd1533d",
+                "shasum": ""
+            },
+            "require": {
+                "getkirby/composer-installer": "^1.2"
+            },
+            "type": "kirby-plugin",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Arno Schlipf"
+                }
+            ],
+            "support": {
+                "issues": "https://github.com/arnoson/kirby-template-sugar/issues",
+                "source": "https://github.com/arnoson/kirby-template-sugar/tree/v0.0.4"
+            },
+            "time": "2023-04-06T13:26:59+00:00"
         },
         {
             "name": "arnoson/kirby-vite",
