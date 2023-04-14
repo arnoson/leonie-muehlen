@@ -1,0 +1,55 @@
+<?php
+
+function style(array $vars) {
+  $pairs = [];
+
+  foreach ($vars as $key => $value) {
+    $value = strval($value);
+    if (isset($value)) {
+      array_push($pairs, "$key: " . strval($value));
+    }
+  }
+
+  return implode('; ', $pairs);
+}
+
+function classList(array $list) {
+  $names = [];
+  foreach (array_filter($list) as $key => $value) {
+    if (is_int($key)) {
+      $names[] = $value;
+    } elseif ($value) {
+      $names[] = $key;
+    }
+  }
+  return implode(' ', array_filter($names));
+}
+
+function randomFloat($min, $max) {
+  return $min + lcg_value() * abs($max - $min);
+}
+
+function ease_in_cubic($x) {
+  return $x * $x * $x;
+}
+
+function random_int_cubic($min, $max) {
+  $value = ease_in_cubic(lcg_value());
+  return round($min + ($max - $min) * $value);
+}
+
+function probability($propability) {
+  return lcg_value() <= $propability;
+}
+
+function rotatingChars(string $text) {
+  return implode(
+    '',
+    array_map(
+      fn($char) => $char === ' '
+        ? ' '
+        : "<span class=\"rotating-char\">$char</span>",
+      mb_str_split($text)
+    )
+  );
+}

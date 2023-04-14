@@ -18,7 +18,8 @@ vendor
 /content
 
 site/plugins/*
-!site/plugins/custom
+!site/plugins/extend
+!site/plugins/helpers
 
 /public/media/*
 !/public/media/index.html

@@ -1,0 +1,4 @@
+.k-item[data-option-group='true'],
+.k-item[data-option-group='true'] + .k-item {
+  outline: 7px solid orange;
+}
