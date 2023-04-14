@@ -1,7 +1,11 @@
 title: Bilder
 
-sections:
-  files:
+fields:
+  images:
+    type: files
     label: Dateien
     layout: cards
     template: project-image
+    query: site.find('projekte').children.images
+    uploads: false
+    limit: 0

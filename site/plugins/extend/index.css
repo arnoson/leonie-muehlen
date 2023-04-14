@@ -2,3 +2,15 @@
 .k-item[data-option-group='true'] + .k-item {
   outline: 7px solid orange;
 }
+
+.k-item {
+  transition: opacity 500ms;
+}
+
+.k-item[data-option-draft='true'] {
+  opacity: 0.5;
+}
+
+/* .k-item-buttons {
+  display: none;
+} */

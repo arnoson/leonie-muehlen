@@ -1,5 +1,26 @@
 <?php
 
+function mergeFiles() {
+  $imagesPage = page('bilder');
+  $images = $imagesPage
+    ->content()
+    ->images()
+    ->toFiles();
+
+  foreach (page('projekte')->children() as $project) {
+    foreach ($project->images() as $image) {
+      $images->add($image);
+    }
+  }
+
+  $imagesPage->update([
+    'images' => array_map(
+      fn($image) => $image->uuid()->toString(),
+      $images->values()
+    ),
+  ]);
+}
+
 function style(array $vars) {
   $pairs = [];
 

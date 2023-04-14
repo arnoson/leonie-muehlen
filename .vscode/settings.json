@@ -2,6 +2,7 @@
   "[htaccess]": {
     "editor.formatOnSave": false
   },
+  "editor.formatOnSave": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "html.format.wrapAttributes": "force-expand-multiline",
   "explorer.fileNesting.enabled": true,
