@@ -1,8 +1,6 @@
 <?php
-/**
- * @var Kirby\Image\Image $image
- * @var Kirby\Cms\Page $project
- * */
+/** @var Kirby\Image\File $image */
+$project = $image->parent();
 
 $ratio = $image->ratio();
 $isPortrait = $image->orientation() === 'portrait';
