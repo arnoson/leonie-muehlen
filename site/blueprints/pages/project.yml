@@ -5,3 +5,4 @@ sections:
     type: files
     label: Bilder
     layout: cards
+    template: project-image

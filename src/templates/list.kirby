@@ -1,6 +1,19 @@
 <layout:default>
 
-<snippet:menu />
+<slot:header>
+  <snippet:menu />
+</slot:header>
 
-Jauu
+<slot>
+  <ul>
+  <?php foreach (page('projekte')->children() as $project): ?>
+    <li>
+    <a href="<?= $project->url() ?>">
+      <h3><?= $project->title() ?></h3>
+      2023, Material, usw.
+    </a>
+    </li>
+    <?php endforeach; ?>
+  </ul>
+</slot>
 

@@ -8,11 +8,15 @@
         </a>
       </h1>
     </li>
-    <li class="font-l">
+    <li class="font-l menu-icon">
       <?php if ($page->intendedTemplate()->name() === 'list'): ?>
-        <a href="<?= $site->url() ?>">Grid</a>
-      <?php else: ?>
-        <a href="<?= $site->url() ?>/liste">Liste</a>
+        <a href="<?= $site->url() ?>">
+          <?= asset('assets/icons/grid-icon.svg')->read() ?>
+        </a>
+        <?php else: ?>
+        <a href="<?= $site->url() ?>/liste">
+        <?= asset('assets/icons/list-icon.svg')->read() ?>
+        </a>
       <?php endif; ?>
     </li>
     <?php foreach ($site->children()->listed() as $child): ?>

@@ -1,8 +1,4 @@
 body[data-template='project'] {
-  // .header {
-  //   text-align: center;
-  // }
-
   main {
     max-width: 1000px;
     padding: var(--gap);
@@ -16,7 +12,7 @@ body[data-template='project'] {
     svg {
       display: block;
       overflow: visible;
-      height: 1em;
+      height: 0.8em;
     }
 
     line {
