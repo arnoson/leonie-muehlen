@@ -1,25 +1,25 @@
 .DS_Store
 node_modules/
+.vscode/.*
+.dev
 .env
-
-# Template Sugar
-/site/layouts
-/site/snippets
-/site/templates
+!.env.example
+.env.*
+!.env.*.example
 
 # Frontend
 /public/assets/
 /public/dist/
+/site/config/vite.config.php
 
 # Kirby
-.dev
-kirby
-vendor
+/kirby
+/vendor
 /content
+/site/compiled
 
-site/plugins/*
-!site/plugins/extend
-!site/plugins/helpers
+/site/plugins/*
+!/site/plugins/custom*
 
 /public/media/*
 !/public/media/index.html

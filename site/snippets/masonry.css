@@ -8,18 +8,30 @@
 .masonry-cell {
   --width: min(
     var(--columns),
-    calc(var(--min-image-width) + var(--scale) * (var(--max-image-width) - var(--min-image-width)))
+    calc(
+      var(--min-image-width) + var(--scale) *
+        (var(--max-image-width) - var(--min-image-width))
+    )
   );
-  --height: calc(var(--width) * var(--ratio));
+  --height: calc(var(--width) / var(--ratio));
 
   --available-padding-horizontal: calc((var(--columns) - var(--width)));
-  --padding-side-horizontal: min(var(--max-padding-horizontal), calc(var(--available-padding-horizontal) / 2));
+  --padding-side-horizontal: min(
+    var(--max-padding-horizontal),
+    calc(var(--available-padding-horizontal) / 2)
+  );
   --padding-side-vertical: var(--max-padding-vertical);
 
   --padding-top: calc(var(--padding-top-scale) * var(--padding-side-vertical));
-  --padding-right: calc(var(--padding-right-scale) * var(--padding-side-horizontal));
-  --padding-bottom: calc(var(--padding-bottom-scale) * var(--padding-side-vertical));
-  --padding-left: calc(var(--padding-left-scale) * var(--padding-side-horizontal));
+  --padding-right: calc(
+    var(--padding-right-scale) * var(--padding-side-horizontal)
+  );
+  --padding-bottom: calc(
+    var(--padding-bottom-scale) * var(--padding-side-vertical)
+  );
+  --padding-left: calc(
+    var(--padding-left-scale) * var(--padding-side-horizontal)
+  );
 
   --padding-horizontal: calc(var(--padding-left) + var(--padding-right));
   --padding-vertical: calc(var(--padding-top) + var(--padding-bottom));
@@ -38,11 +50,6 @@
   padding-left: calc(var(--cell-size) * var(--padding-left));
   box-sizing: border-box;
 
-  &-content {
-    width: calc(var(--cell-size) * var(--width));
-    height: calc(var(--cell-size) * var(--height));
-  }
-
   &.extra-space {
     --scale-left: calc(0.5 + var(--random-1) * 0.5);
     --scale-right: calc(0.5 + var(--random-2) * 0.5);
@@ -54,10 +61,15 @@
   &.full-width {
     --width: min(var(--columns), 50) !important;
     --height: calc(var(--width) / var(--ratio)) !important;
-    // On huge screens, full-width would be too much, so we constrain the width
-    // and center it instead.
+    /* On huge screens, full-width would be too much, so we constrain the width
+    and center it instead. */
     --padding: (var(--columns) - var(--width)) / 2;
     --padding-left: var(--padding) !important;
     --padding-right: var(--padding) !important;
   }
+}
+
+.masonry-cell-content {
+  width: calc(var(--cell-size) * var(--width));
+  height: calc(var(--cell-size) * var(--height));
 }

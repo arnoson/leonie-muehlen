@@ -1,28 +1,27 @@
 {
-  "name": "kirby-vite-basic-kit",
-  "main": "src/index.js",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "deploy": "npm run build && deploy"
+    "dev": "rm -rf ./site/compiled && vite",
+    "build": "rm -rf ./site/compiled && vite build",
+    "start": "ddev start && npm run dev",
+    "deploy": "only-branch main && npm run build && NODE_ENV=production deploy",
+    "deploy-no-build": "only-branch main && NODE_ENV=production deploy",
+    "stage": "npm run build && NODE_ENV=development deploy",
+    "stage-no-build": "NODE_ENV=development deploy"
   },
-  "author": "arnoson",
-  "license": "MIT",
   "devDependencies": {
-    "@prettier/plugin-php": "^0.19.2",
-    "@types/node": "^18.11.9",
-    "@very-simple/deploy": "^0.0.4",
-    "dotenv": "^16.0.3",
-    "prettier": "^2.8.0",
-    "sass": "^1.56.0",
-    "vite": "^4.0.0",
-    "vite-plugin-kirby": "^0.2.0",
-    "vite-plugin-kirby-template-sugar": "^0.0.4"
+    "@prettier/plugin-php": "^0.21.0",
+    "@types/node": "^20.0.0",
+    "only-branch": "^0.0.2",
+    "postcss-custom-media": "^10.0.2",
+    "postcss-nesting": "^12.0.1",
+    "prettier": "^3.0.0",
+    "vite-plugin-kirby": "^5.0.1",
+    "vite-plugin-kirby-template-sugar": "^0.3.0"
   },
   "dependencies": {
-    "@very-simple/components": "^0.5.0",
-    "@very-simple/links": "^0.2.2",
-    "loadeer": "^2.1.0"
+    "@very-simple/components": "^0.6.0",
+    "@very-simple/deploy": "^0.0.6",
+    "unlazy": "^0.10.2"
   }
 }

@@ -7,12 +7,13 @@
   "html.format.wrapAttributes": "force-expand-multiline",
   "explorer.fileNesting.enabled": true,
   "explorer.fileNesting.patterns": {
-    "*.kirby": "${capture}.js, ${capture}.ts, ${capture}.css, ${capture}.scss",
+    "*.kirby": "${capture}.js, ${capture}.ts, ${capture}.css",
     "vite.config.ts": "deploy.config.ts"
   },
   "cSpell.words": ["endsnippet"],
-  "scss.lint.validProperties": ["vector-effect"],
+  "css.lint.validProperties": ["vector-effect"],
   "files.associations": {
     "*.kirby": "php"
-  }
+  },
+  "intelephense.environment.phpVersion": "8.0"
 }

@@ -18,18 +18,18 @@ $template ??= $page->intendedTemplate(); ?>
     name="template"
     content="<?= $template ?>"
   >
+  <meta name="view-transition" content="same-origin" />
   <title>Kirby Vite Basic</title>
-  <?= vite()->css('index.ts') ?>
+  <?= vite()->css('scrips/index.ts') ?>
   <?= js('assets/setup.js') ?>
-  <?= vite()->js('index.ts', ['defer' => true]) ?>
+  <?= vite()->js('scripts/index.ts', ['defer' => true]) ?>
 </head>
 
 <body data-template="<?= $template ?>" data-layout="default">
   <?php if ($header = $slots->header()): ?>
-  <header class="header<?= e(
-    $stickyHeader ?? false,
-    ' sticky'
-  ) ?>"><?= $header ?></header>
+  <header <?= classes('header', ['sticky' => $stickyHeader ?? false]) ?>>
+    <?= $header ?>
+  </header>
   <?php endif; ?>
   <?= $slots->default() ?>
 </body>

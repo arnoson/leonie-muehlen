@@ -1,4 +1,4 @@
-<layout:default @stickyHeader="<? true ?>">
+<layout:default $stickyHeader="<? true ?>">
 
 <slot:header>
   <snippet:menu />

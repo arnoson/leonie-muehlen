@@ -30,9 +30,9 @@
       qui</div>
     <div class="project-gallery">
     <?php foreach ($page->images() as $image): ?>
-    <figure class="project-gallery-image">
-      <snippet:picture @file="<? $image ?>" />
-    </figure>
+    <!-- <figure class="project-gallery-image"> -->
+      <snippet:image $image="<? $image ?>" />
+    <!-- </figure> -->
     <?php endforeach; ?>
     </div>
   </main>

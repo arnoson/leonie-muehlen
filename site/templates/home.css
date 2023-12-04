@@ -1,7 +1,7 @@
 body[data-template='home'] {
   .project-image {
     position: relative;
-    z-index: 1; // Place images above menu.
-    // transition: filter 100ms;
+    /* Place images above menu. */
+    z-index: 1;
   }
 }
