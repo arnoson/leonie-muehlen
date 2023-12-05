@@ -1,6 +1,8 @@
-body[data-template='project'] {
+@import '~/styles/props.css';
+
+@layer default {
   main {
-    max-width: 1000px;
+    max-width: var(--container);
     padding: var(--gap);
     margin: 0 auto;
   }
@@ -22,25 +24,45 @@ body[data-template='project'] {
     }
   }
 
+  .project-title {
+    padding-left: calc(var(--gap) * 2);
+  }
+
   .project-text {
-    width: 80%;
-    margin: var(--gap) 0;
-    margin-left: var(--gap);
+    width: 90%;
+    margin: var(--gap) 0 2.25rem var(--gap);
+  }
+
+  .project-info {
+    float: left;
+    padding-right: 3ch;
+    padding-bottom: 0rem;
+    font-size: 0.7rem;
+    max-width: 20ch;
+    margin-left: -9ch;
+    text-align: right;
+  }
+
+  .project-info-row {
+    *:first-child {
+      margin-right: 1ch;
+      /* font-style: italic; */
+    }
+    *:last-child {
+      /* font-style: italic; */
+    }
   }
 
   .project-gallery {
     display: flex;
     flex-wrap: wrap;
     gap: var(--gap);
-  }
 
-  .project-gallery-image {
-    display: flex;
-    align-items: center;
-    img {
-      display: block;
-      max-width: 300px;
-      max-height: 300px;
+    figcaption {
+      font-size: 0.7rem;
+      margin-top: 0.2rem;
+      margin-right: 0.2rem;
+      text-align: right;
     }
   }
 }

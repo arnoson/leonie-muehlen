@@ -13,7 +13,7 @@ if ($isSvg) {
   $lazy = false;
 }
 
-$style = 'aspect-ratio: ' . ($ratio ?? $image->ratio());
+$style = 'aspect-ratio: ' . $image->ratio();// ($ratio ?? $image->ratio());
 
 $src = $image->url();
 $srcset = $image->autoSrcset([
@@ -36,11 +36,12 @@ $normalAttr = [
 $lazyAttr = [
   'data-src' => $src,
   'data-srcset' => $srcset,
-  'data-thumbhash' => $image->thumbhash(),
+  // 'data-thumbhash' => $image->thumbhash(),
   'data-sizes' => 'auto',
   'loading' => 'lazy',
 ];
 ?>
+
 
 <img <?= attributes(
   A::append($commonAttr, $lazy ? $lazyAttr : $normalAttr),

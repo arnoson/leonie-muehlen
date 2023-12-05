@@ -1,5 +1,14 @@
+@import '~/styles/props.css';
+
 body[data-layout='default'] {
   .header {
-    padding: calc(var(--gap) * 0.7) var(--gap);
+    display: flex;
+    align-items: center;
+    height: var(--header-height);
+    padding-inline: 2rem;
+
+    > * {
+      width: 100%;
+    }
   }
 }

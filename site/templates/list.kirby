@@ -5,15 +5,17 @@
 </slot:header>
 
 <slot>
-  <ul>
-  <?php foreach (page('projekte')->children() as $project): ?>
-    <li>
-    <a href="<?= $project->url() ?>">
-      <h3><?= $project->title() ?></h3>
-      2023, Material, usw.
-    </a>
-    </li>
-    <?php endforeach; ?>
-  </ul>
+  <main>
+    <ul class="list">
+      <?php foreach (page('projekte')->children() as $project): ?>
+        <li>
+          <a href="<?= $project->url() ?>#back">
+            <h3 class="project-title"><?= $project->title() ?></h3>
+            <div class="project-info">Jahr: 2023<br>Materialien: Zement, diverse Schlagstoffe<br>Maße: 20 x 20 x 2cm<br>Stück: 25</div>
+          </a>
+        </li>
+      <?php endforeach; ?>
+    </ul>
+  </main>
 </slot>
 

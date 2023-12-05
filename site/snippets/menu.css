@@ -1,27 +1,29 @@
-.menu {
-  ul {
+@layer component {
+  .menu {
+    ul {
+      display: flex;
+      gap: var(--gap);
+      margin: 0;
+      padding: 0;
+    }
+
+    li {
+      list-style: none;
+    }
+
+    a {
+      text-decoration: none;
+    }
+  }
+
+  .menu-icon a {
+    height: 100%;
     display: flex;
-    gap: var(--gap);
-    margin: 0;
-    padding: 0;
+    align-items: center;
   }
 
-  li {
-    list-style: none;
+  .menu-icon svg {
+    height: 1.1em;
+    width: auto;
   }
-
-  a {
-    text-decoration: none;
-  }
-}
-
-.menu-icon a {
-  height: 100%;
-  display: flex;
-  align-items: center;
-}
-
-.menu-icon svg {
-  height: 1.1em;
-  width: auto;
 }

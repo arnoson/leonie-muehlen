@@ -1,0 +1,15 @@
+@import './layers.css';
+@import './text.css';
+@import './media.css';
+
+@layer default {
+  :root {
+    /* Color */
+    --color: hsl(9deg 100% 59%);
+    --bg: floralwhite;
+
+    /* Sizes */
+    --container: 1200px;
+    --header-height: 4.5rem;
+  }
+}

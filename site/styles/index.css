@@ -50,3 +50,7 @@ h1,
 h2 {
   font-size: var(--font-l);
 }
+
+img {
+  background-color: var(--color);
+}

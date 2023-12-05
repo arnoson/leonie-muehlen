@@ -1,4 +1,4 @@
-<layout:default>
+<layout:default $stickyHeader="<? true ?>">
 
 <slot:header>
   <nav class="flex font-l justify-end">
@@ -13,8 +13,16 @@
 
 <slot>
   <main class="project">
-    <h2 class="flex-1"><?= $page->title() ?></h2>
-    <div class="project-text">qui soluta consectetur dolorum et quasi iusto illum vitae iusto incidunt impedit aliquid
+    <h2 class="project-title flex-1"><?= $page->title() ?></h2>
+    <div class="project-text">
+      <div class="project-info">
+        <div class="project-info-row"><span>Jahr:</span><span>2023</span></div>
+        <div class="project-info-row"><span>Materialien:</span><span>Zement, diverse Schlagstoffe</span></div>
+        <div class="project-info-row"><span>Maße:</span><span>20 x 20 x 2cm</span></div>
+        <div class="project-info-row"><span>Stück:</span><span>25</span></div>
+      </div>
+
+      qui soluta consectetur dolorum et quasi iusto illum vitae iusto incidunt impedit aliquid
       iste
       facere et veniam
       atque reprehenderit quo magnam eos accusantium ut iusto voluptas adipisci iste ut et praesentium placeat quod
@@ -30,9 +38,29 @@
       qui</div>
     <div class="project-gallery">
     <?php foreach ($page->images() as $image): ?>
-    <!-- <figure class="project-gallery-image"> -->
-      <snippet:image $image="<? $image ?>" />
-    <!-- </figure> -->
+      <?php
+        $aspectRatio = $image->ratio();
+        $maxWidth = $maxHeight = 500;
+        
+        if ($aspectRatio > 1) {
+          $newWidth = $maxWidth;
+          $newHeight = round($maxWidth / $aspectRatio);
+        } else {
+          $newWidth = round($maxHeight * $aspectRatio);
+          $newHeight = $maxHeight;
+        }
+      ?>
+
+      <figure>
+        <snippet:image 
+          $image
+          width="<? $newWidth ?>"
+          height="<? $newHeight ?>"
+        />
+        <figcaption>
+          © Image Credits
+        </figcaption>
+      </figure>
     <?php endforeach; ?>
     </div>
   </main>

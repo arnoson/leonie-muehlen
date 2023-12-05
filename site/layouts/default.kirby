@@ -20,9 +20,14 @@ $template ??= $page->intendedTemplate(); ?>
   >
   <meta name="view-transition" content="same-origin" />
   <title>Kirby Vite Basic</title>
-  <?= vite()->css('scrips/index.ts') ?>
+  
   <?= js('assets/setup.js') ?>
+  
+  <?= vite()->css('scripts/index.ts') ?>
   <?= vite()->js('scripts/index.ts', ['defer' => true]) ?>
+
+  <?= vite()->css("templates/$template.css", try: true) ?>
+  <?= vite()->js("templates/$template.ts", try: true) ?>
 </head>
 
 <body data-template="<?= $template ?>" data-layout="default">

@@ -1,5 +1,15 @@
-.project-image {
-  display: block;
-  object-fit: cover;
-  aspect-ratio: var(--ratio);
+@layer component {
+  .project-image {
+    position: relative;
+    display: block;
+    object-fit: cover;
+    aspect-ratio: var(--ratio);
+    transition: opacity 500ms;
+    /* Place images above menu. */
+    z-index: 1;
+  }
+
+  body[data-show-header='true'] .project-image {
+    opacity: 0.2;
+  }
 }

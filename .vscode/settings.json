@@ -12,8 +12,9 @@
   },
   "cSpell.words": ["endsnippet"],
   "css.lint.validProperties": ["vector-effect"],
+  "css.lint.unknownAtRules": "ignore",
   "files.associations": {
     "*.kirby": "php"
   },
-  "intelephense.environment.phpVersion": "8.0"
+  "intelephense.environment.phpVersion": "8.2"
 }

@@ -1,7 +1,5 @@
-body[data-template='home'] {
-  .project-image {
-    position: relative;
-    /* Place images above menu. */
-    z-index: 1;
+@layer default {
+  body[data-show-header='true'] .header {
+    z-index: 2;
   }
 }

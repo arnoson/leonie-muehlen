@@ -12,7 +12,7 @@ $paddingLeftScale = randomFloat(0, 1);
 $paddingRightScale = randomFloat(0, 1);
 
 $extraSpace = false;// $scale <= 0.8 && probability(0.1);
-$fullWidth = false; // !$isPortrait && probability(0.1);
+$fullWidth = false;// !$isPortrait && probability(0.1);
 ?>
 
 
@@ -29,7 +29,7 @@ $fullWidth = false; // !$isPortrait && probability(0.1);
   --padding-bottom-scale="<?= $paddingBottomScale ?>"
   --padding-left-scale="<?= $paddingLeftScale ?>"
 >
-  <a href="<?= $project->url() ?>">
+  <a href="<?= $project->url() ?>#back">
     <snippet:image $image class="project-image masonry-cell-content" />
   </a>
 </div>
