@@ -8,7 +8,7 @@
         </a>
       </h1>
     </li>
-    <li class="font-l menu-icon">
+    <li class="menu-icon">
       <?php if ($page->intendedTemplate()->name() === 'list'): ?>
         <a href="<?= $site->url() ?>">
           <?= asset('assets/icons/grid-icon.svg')->read() ?>
@@ -21,7 +21,7 @@
     </li>
     <?php foreach ($site->children()->listed() as $child): ?>
       <?php $class = $child->isActive() ? 'active' : ''; ?>
-      <li class="font-l">
+      <li>
         <a class="<?= $class ?>" href="<?= $child->url() ?>">
           <?= $child->title() ?>
         </a>

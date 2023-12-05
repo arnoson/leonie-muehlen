@@ -1,14 +1,20 @@
 @import '~/styles/props.css';
 
-body[data-layout='default'] {
-  .header {
-    display: flex;
-    align-items: center;
-    height: var(--header-height);
-    padding-inline: 2rem;
-
-    > * {
+@layer default {
+  body[data-layout='default'] {
+    .header {
+      position: sticky;
+      top: 0;
+      display: flex;
+      align-items: center;
+      padding-inline: var(--header-padding-inline);
       width: 100%;
+
+      > * {
+        width: 100%;
+        /* Apply the block padding on the children so we don't crash sticky. */
+        padding-block: var(--header-padding-block);
+      }
     }
   }
 }

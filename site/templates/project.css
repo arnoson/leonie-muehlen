@@ -1,10 +1,26 @@
 @import '~/styles/props.css';
 
 @layer default {
+  :root {
+    --close-size: 1.2rem;
+    --close-baseline-shift: 0.36rem;
+  }
+
   main {
     max-width: var(--container);
     padding: var(--gap);
+
+    @media (--md-below) {
+      padding-top: 0;
+    }
+
     margin: 0 auto;
+  }
+
+  .project-menu {
+    display: flex;
+    justify-content: end;
+    font-size: var(--text-lg);
   }
 
   .close {
@@ -14,7 +30,8 @@
     svg {
       display: block;
       overflow: visible;
-      height: 0.8em;
+      height: var(--close-size);
+      margin-top: var(--close-baseline-shift);
     }
 
     line {
@@ -24,23 +41,54 @@
     }
   }
 
+  /* An invisible spacers that floats above the close icon and forces the title
+  to break, so it wont overlap the icon. */
+  .project-title-close-spacer {
+    float: right;
+    width: var(--close-size);
+    height: var(--close-size);
+    margin-block: var(--close-baseline-shift);
+    margin-left: 1rem;
+    margin-right: calc(var(--header-padding-inline) - var(--gap));
+
+    @media (--md) {
+      display: none;
+    }
+  }
+
   .project-title {
-    padding-left: calc(var(--gap) * 2);
+    padding-left: var(--gap);
+
+    @media (--lg) {
+      padding-left: calc(var(--gap) * 2);
+    }
+
+    @media (--lg-below) {
+      padding-block: var(--header-padding-block);
+    }
   }
 
   .project-text {
-    width: 90%;
-    margin: var(--gap) 0 2.25rem var(--gap);
+    margin-block: var(--gap) 2.25rem;
+
+    @media (--md) {
+      width: 90%;
+      margin-left: var(--gap);
+    }
   }
 
   .project-info {
     float: left;
-    padding-right: 3ch;
+    max-width: 24ch;
+    margin-bottom: 0.3em;
+    padding-right: var(--gap);
     padding-bottom: 0rem;
-    font-size: 0.7rem;
-    max-width: 20ch;
-    margin-left: -9ch;
+    font-size: var(--text-sm);
     text-align: right;
+
+    @media (--xl) {
+      margin-left: -9ch;
+    }
   }
 
   .project-info-row {
@@ -59,10 +107,18 @@
     gap: var(--gap);
 
     figcaption {
-      font-size: 0.7rem;
+      font-size: var(--text-sm);
       margin-top: 0.2rem;
       margin-right: 0.2rem;
       text-align: right;
+    }
+  }
+}
+
+@layer override {
+  .header {
+    @media (--md-below) {
+      position: fixed;
     }
   }
 }

@@ -32,7 +32,7 @@ $template ??= $page->intendedTemplate(); ?>
 
 <body data-template="<?= $template ?>" data-layout="default">
   <?php if ($header = $slots->header()): ?>
-  <header <?= classes('header', ['sticky' => $stickyHeader ?? false]) ?>>
+  <header <?= classes('header') ?>>
     <?= $header ?>
   </header>
   <?php endif; ?>

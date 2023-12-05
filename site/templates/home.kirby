@@ -1,4 +1,4 @@
-<layout:default $stickyHeader="<? true ?>">
+<layout:default>
 
 <slot:header>
   <snippet:menu />
@@ -11,7 +11,7 @@
   $group = null;
 
   // prettier-ignore
-  foreach (page('bilder')->content()->images()->toFiles() as $image) {
+  foreach ($page->content()->images()->toFiles() as $image) {
     if ($group) {
       array_push($group, $image);
       // prettier-ignore

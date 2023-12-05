@@ -15,21 +15,11 @@
 
   --max-padding-vertical: 5;
   --max-padding-horizontal: 5;
-
-  --gap: 1.5rem;
-
-  --color: hsl(0deg 6% 42%);
-  --bg: rgb(255, 255, 253);
-
-  --color: hsl(9deg 100% 59%);
-  --bg: floralwhite;
-
-  --font-m: 1rem;
-  --font-l: 1.3rem;
 }
 
 html {
-  font-size: 1.2em;
+  /* font-size: 1.2em; */
+  scrollbar-gutter: stable both-edges;
 }
 
 html,
@@ -42,13 +32,14 @@ body {
 }
 
 body {
-  overflow-y: scroll;
+  overflow-y: auto;
   font-family: Inter;
+  font-size: var(--text-md);
 }
 
 h1,
 h2 {
-  font-size: var(--font-l);
+  font-size: var(--text-lg);
 }
 
 img {

@@ -1,7 +1,7 @@
-<layout:default $stickyHeader="<? true ?>">
+<layout:default>
 
 <slot:header>
-  <nav class="flex font-l justify-end">
+  <nav class="project-menu">
     <a class="close" href="<?= page('home')->url() ?>">
       <svg viewBox="0 0 10 10">
         <line x1="0" y1="0" x2="10" y2="10" />
@@ -13,7 +13,10 @@
 
 <slot>
   <main class="project">
-    <h2 class="project-title flex-1"><?= $page->title() ?></h2>
+    <h2 class="project-title flex-1">
+      <div class="project-title-close-spacer"></div>
+      <?= $page->title() ?>
+    </h2>
     <div class="project-text">
       <div class="project-info">
         <div class="project-info-row"><span>Jahr:</span><span>2023</span></div>

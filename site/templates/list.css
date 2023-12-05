@@ -4,9 +4,15 @@
   main {
     max-width: var(--container);
     margin-inline: auto;
-    columns: 2;
+    padding: var(--gap);
 
-    padding-top: calc(1.5rem);
+    @media (min-width: 375px) {
+      columns: 2;
+    }
+  }
+
+  .list {
+    padding: 0;
   }
 
   .list a {
@@ -16,10 +22,11 @@
   .list li {
     margin-inline: var(--gap);
     margin-bottom: var(--gap);
+    break-inside: avoid;
   }
 
   .project-info {
-    font-size: 0.7rem;
+    font-size: var(--text-sm);
     margin-left: -1.2rem;
   }
 

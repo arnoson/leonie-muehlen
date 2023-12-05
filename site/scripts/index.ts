@@ -8,7 +8,6 @@ import.meta.glob('~/{snippets,layouts}/**/*.(ts|css)', {
 
 mountComponents()
 lazyLoad()
-// window.setTimeout(lazyLoad, 1000)
 
 let scrollStart: number | null
 let prevScroll = 0

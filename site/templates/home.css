@@ -2,4 +2,14 @@
   body[data-show-header='true'] .header {
     z-index: 2;
   }
+
+  main {
+    /* Like the fluid `--gap` but starting a bit smaller. */
+    padding: 0.5rem;
+    padding: clamp(
+      0.5rem,
+      0.06363636363636366rem + 2.1818181818181817vw,
+      1.7rem
+    );
+  }
 }

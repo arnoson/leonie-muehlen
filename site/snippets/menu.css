@@ -1,10 +1,13 @@
 @layer component {
   .menu {
+    font-size: var(--text-lg);
+
     ul {
       display: flex;
       gap: var(--gap);
       margin: 0;
       padding: 0;
+      align-items: start;
     }
 
     li {
@@ -23,6 +26,8 @@
   }
 
   .menu-icon svg {
+    /* small baseline shift */
+    margin-top: 0.06rem;
     height: 1.1em;
     width: auto;
   }
