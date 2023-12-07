@@ -41,6 +41,15 @@
     }
   }
 
+  .next {
+    font-size: var(--text-lg);
+    text-decoration: none;
+    position: fixed;
+    bottom: var(--header-padding-block);
+    /* top: 50%;
+    transform: translateY(-50%); */
+  }
+
   /* An invisible spacers that floats above the close icon and forces the title
   to break, so it wont overlap the icon. */
   .project-title-close-spacer {
@@ -94,10 +103,6 @@
   .project-info-row {
     *:first-child {
       margin-right: 1ch;
-      /* font-style: italic; */
-    }
-    *:last-child {
-      /* font-style: italic; */
     }
   }
 

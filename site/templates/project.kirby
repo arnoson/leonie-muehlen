@@ -1,3 +1,8 @@
+<?php
+/** @var Kirby\Cms\Page $page */
+$next = $page->next() ?? page('projekte')->children()->first();
+?>
+
 <layout:default>
 
 <slot:header>
@@ -8,6 +13,7 @@
         <line x1="10" y1="0" x2="0" y2="10" />
       </svg>
     </a>
+    <a class="next" href="<?= $next->url() ?>">⟶</a>
   </nav>
 </slot:header>
 
