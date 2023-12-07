@@ -21,13 +21,29 @@ $template ??= $page->intendedTemplate(); ?>
   <meta name="view-transition" content="same-origin" />
   <title>Kirby Vite Basic</title>
   
-  <?= js('assets/setup.js') ?>
-  
   <?= vite()->css('scripts/index.ts') ?>
   <?= vite()->js('scripts/index.ts', ['defer' => true]) ?>
 
   <?= vite()->css("templates/$template.css", try: true) ?>
   <?= vite()->js("templates/$template.ts", try: true) ?>
+
+  <script>
+    function resize() {
+      const minColumns = 28
+      const columnWidth = 30
+
+      const root = document.documentElement
+      const width = document.documentElement.clientWidth
+      const columns = Math.max(minColumns, Math.floor(width / columnWidth))
+      const cellSize = Math.floor(width / columns)
+
+      root.style.setProperty('--columns', `${columns}`)
+      root.style.setProperty('--cell-size', `${cellSize}px`)
+    }
+
+    window.addEventListener('resize', resize)
+    resize()
+  </script>
 </head>
 
 <body data-template="<?= $template ?>" data-layout="default">
