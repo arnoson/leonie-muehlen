@@ -1,6 +1,9 @@
-const isFromList = location.hash === '#from-list'
+const goBackOnClose = location.hash === '#back'
 history.replaceState(null, '', ' ') // Remove the hash
 
-if (isFromList) {
-  document.querySelector('.close')?.setAttribute('href', '/liste')
+if (goBackOnClose) {
+  document.querySelector('.close')?.addEventListener('click', (e) => {
+    e.preventDefault()
+    history.back()
+  })
 }

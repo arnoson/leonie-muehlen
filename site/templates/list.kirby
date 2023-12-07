@@ -9,7 +9,7 @@
     <ul class="list">
       <?php foreach (page('projekte')->children() as $project): ?>
         <li>
-          <a href="<?= $project->url() ?>#from-list">
+          <a href="<?= $project->url() ?>#back">
             <h3 class="project-title"><?= $project->title() ?></h3>
             <div class="project-info">Jahr: 2023<br>Materialien: Zement, diverse Schlagstoffe<br>Maße: 20 x 20 x 2cm<br>Stück: 25</div>
           </a>
