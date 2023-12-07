@@ -10,22 +10,8 @@
 
     /* Sizes */
     --container: 1200px;
-
-    --header-padding-inline: 2rem;
-    --header-padding-inline: clamp(
-      1rem,
-      0.6363636363636364rem + 1.8181818181818181vw,
-      2rem
-    );
-
-    --header-padding-block: 1.35rem;
-    --header-padding-block: clamp(
-      0.85rem,
-      0.6681818181818181rem + 0.9090909090909092vw,
-      1.35rem
-    );
-
-    --gap: 1.7rem;
-    --gap: clamp(1rem, 0.7454545454545455rem + 1.2727272727272725vw, 1.7rem);
+    --header-padding-inline: fluid(1rem, 2rem);
+    --header-padding-block: fluid(0.85rem, 1.35rem);
+    --gap: fluid(1rem, 1.7rem);
   }
 }

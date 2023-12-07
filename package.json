@@ -10,6 +10,7 @@
     "stage-no-build": "NODE_ENV=development deploy"
   },
   "devDependencies": {
+    "@lehoczky/postcss-fluid": "^1.0.3",
     "@prettier/plugin-php": "^0.21.0",
     "@types/node": "^20.0.0",
     "only-branch": "^0.0.2",

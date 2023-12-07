@@ -3,18 +3,8 @@
 @layer default {
   :root {
     /* Size */
-    --text-sm: 0.84rem;
-    --text-sm: clamp(
-      0.72rem,
-      0.6763636363636364rem + 0.21818181818181814vw,
-      0.84rem
-    );
-    --text-md: 1.2rem;
-    --text-md: clamp(
-      0.9rem,
-      0.790909090909091rem + 0.5454545454545453vw,
-      1.2rem
-    );
+    --text-sm: fluid(0.72rem, 0.84rem);
+    --text-md: fluid(0.9rem, 1.2rem);
     --text-lg: 1.5rem;
 
     /* Weight */
