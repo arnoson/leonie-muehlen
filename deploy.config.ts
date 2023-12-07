@@ -1,5 +1,7 @@
 import { defineDeployConfig } from '@very-simple/deploy'
-import 'dotenv/config.js'
+import { config } from 'dotenv'
+
+config({ path: `.env.${process.env.NODE_ENV}` })
 
 export default defineDeployConfig({
   host: process.env.FTP_HOST!,
@@ -15,8 +17,10 @@ export default defineDeployConfig({
     '^public/media/',
     '^content/',
     '^storage/',
+    '^storage/cache/',
+    '^storage/sessions/',
     'robots.txt',
   ],
   excludeGlob: ['.*', '.*/'],
-  include: ['.htaccess'],
+  include: ['.htaccess', '.vite'],
 })
