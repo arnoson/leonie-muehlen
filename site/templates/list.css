@@ -6,7 +6,7 @@
     margin-inline: auto;
     padding: var(--gap);
 
-    @media (min-width: 375px) {
+    @media (--sm) {
       columns: 2;
     }
   }
@@ -20,18 +20,22 @@
   }
 
   .list li {
+    /* Make sure the scale happens from the 'real' center */
+    width: fit-content;
+
     margin-inline: var(--gap);
     margin-bottom: var(--gap);
     break-inside: avoid;
+    transition: var(--pop-out);
+
+    &:hover {
+      scale: var(--pop-out-scale);
+    }
   }
 
   .project-info {
     font-size: var(--text-sm);
     margin-left: -1.2rem;
-  }
-
-  .project-title {
-    /* text-decoration: underline; */
   }
 
   li::marker {

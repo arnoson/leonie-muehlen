@@ -13,5 +13,10 @@
     --header-padding-inline: fluid(1rem, 2rem);
     --header-padding-block: fluid(0.85rem, 1.35rem);
     --gap: fluid(1rem, 1.7rem);
+
+    /* Transitions */
+    --pop-out: scale 150ms ease-in-out;
+    --pop-out-scale: 1.04;
+    --pop-out-scale-sm: 1.02;
   }
 }

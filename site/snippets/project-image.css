@@ -1,5 +1,7 @@
+@import '~/styles/props.css';
+
 @layer component {
-  .project-image {
+  .project-image img {
     position: relative;
     display: block;
     object-fit: cover;
@@ -7,5 +9,10 @@
     transition: opacity 500ms;
     /* Place images above menu. */
     z-index: 1;
+    transition: var(--pop-out);
+
+    &:hover {
+      scale: var(--pop-out-scale-sm);
+    }
   }
 }
