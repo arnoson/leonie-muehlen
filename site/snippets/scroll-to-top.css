@@ -1,0 +1,23 @@
+@layer component {
+  .scroll-to-top {
+    position: fixed;
+    width: min-content;
+    bottom: 0;
+    right: 0;
+    margin: var(--gap);
+    transform: rotate(-90deg);
+
+    font-size: var(--text-lg);
+    text-decoration: none;
+
+    z-index: 2;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 200ms;
+
+    &[data-visible='true'] {
+      pointer-events: all;
+      opacity: 1;
+    }
+  }
+}

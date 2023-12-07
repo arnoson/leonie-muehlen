@@ -33,4 +33,5 @@
   }
   ?>
   </snippet:masonry>
+  <snippet:scroll-to-top />
 </slot>

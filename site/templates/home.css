@@ -1,4 +1,11 @@
+@import '~/styles/props.css';
+
 @layer default {
+  body,
+  html {
+    scroll-behavior: smooth;
+  }
+
   main {
     /* Like the fluid `--gap` but starting a bit smaller. */
     padding: 0.5rem;

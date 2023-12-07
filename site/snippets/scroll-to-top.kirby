@@ -1,0 +1,7 @@
+<a
+  data-simple-component="scroll-to-top"
+  class="scroll-to-top"
+  href="#"
+  aria-label="Nach oben scrollen"
+  data-visible="false"
+>⟶</a>
