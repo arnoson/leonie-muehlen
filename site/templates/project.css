@@ -78,11 +78,12 @@
   }
 
   .project-text {
-    margin-block: var(--gap) 2.25rem;
+    margin-block: var(--gap) calc(var(--gap) * 2);
 
     @media (--md) {
       width: 90%;
       margin-left: var(--gap);
+      margin-bottom: calc(var(--gap) * 3);
     }
   }
 
