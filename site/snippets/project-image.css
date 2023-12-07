@@ -8,8 +8,4 @@
     /* Place images above menu. */
     z-index: 1;
   }
-
-  body[data-show-header='true'] .project-image {
-    opacity: 0.2;
-  }
 }

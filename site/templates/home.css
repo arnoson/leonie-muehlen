@@ -1,8 +1,4 @@
 @layer default {
-  body[data-show-header='true'] .header {
-    z-index: 2;
-  }
-
   main {
     /* Like the fluid `--gap` but starting a bit smaller. */
     padding: 0.5rem;
