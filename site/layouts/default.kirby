@@ -19,7 +19,10 @@ $template ??= $page->intendedTemplate(); ?>
     content="<?= $template ?>"
   >
   <meta name="view-transition" content="same-origin" />
-  <title>Kirby Vite Basic</title>
+  <title>
+    <?= $site->title() ?>
+    <?php if (!$page->isHomePage()) echo "– " . $page->title() ?>
+  </title>
   
   <?= vite()->css('scripts/index.ts') ?>
   <?= vite()->js('scripts/index.ts', ['defer' => true]) ?>
