@@ -1,0 +1,7 @@
+sections:
+  pages:
+    label: Seiten
+    templates:
+      - home
+      - default
+      - projects

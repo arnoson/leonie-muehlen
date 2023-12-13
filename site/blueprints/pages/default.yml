@@ -1,0 +1,7 @@
+fields:
+  main:
+    type: blocks
+    label: Inhalt
+    fieldsets:
+      - heading
+      - text

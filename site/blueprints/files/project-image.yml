@@ -1,11 +1,15 @@
 fields:
-  project:
-    type: pages
-    multiple: false
-    query: page('projekte').children
+  credits:
+    label: Credits
+    type: text
+    before: ©
+    width: 1/2
+  alt:
+    label: field.blocks.image.alt
+    type: text
     width: 1/2
   group:
     label: Mit nächsten Bild gruppieren
     type: toggle
     default: false
-    width: 1/2
+    width: 1/3

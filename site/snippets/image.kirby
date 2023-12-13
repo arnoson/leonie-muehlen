@@ -4,16 +4,14 @@ use Kirby\Toolkit\A;
 
 $format ??= 'webp';
 $lazy ??= true;
-$ratio ??= null;
+$ratio ??= $image->ratio();
 $sizes ??= null;
 $maxWidth ??= 3000;
 
 $isSvg = $image->mime() === 'image/svg+xml';
-if ($isSvg) {
-  $lazy = false;
-}
+if ($isSvg) $lazy = false;
 
-$style = 'aspect-ratio: ' . $image->ratio();// ($ratio ?? $image->ratio());
+$style = "aspect-ratio: $ratio";
 
 $src = $image->url();
 $srcset = $image->autoSrcset([
@@ -36,12 +34,10 @@ $normalAttr = [
 $lazyAttr = [
   'data-src' => $src,
   'data-srcset' => $srcset,
-  // 'data-thumbhash' => $image->thumbhash(),
   'data-sizes' => 'auto',
   'loading' => 'lazy',
 ];
 ?>
-
 
 <img <?= attributes(
   A::append($commonAttr, $lazy ? $lazyAttr : $normalAttr),

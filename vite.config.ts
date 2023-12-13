@@ -12,6 +12,7 @@ const entries = [
   'site/templates/project.ts',
   'site/templates/home.css',
   'site/templates/list.css',
+  'site/templates/default.css',
 ]
 
 export default defineConfig(({ mode }) => ({

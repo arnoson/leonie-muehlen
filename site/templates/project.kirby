@@ -24,27 +24,19 @@ $next = $page->next() ?? page('projekte')->children()->first();
       <?= $page->title() ?>
     </h2>
     <div class="project-text">
+      <?php $info = $page->info()->toStructure() ?>
+      <?php if ($info->isNotEmpty()): ?>
       <div class="project-info">
-        <div class="project-info-row"><span>Jahr:</span><span>2023</span></div>
-        <div class="project-info-row"><span>Materialien:</span><span>Zement, diverse Schlagstoffe</span></div>
-        <div class="project-info-row"><span>Maße:</span><span>20 x 20 x 2cm</span></div>
-        <div class="project-info-row"><span>Stück:</span><span>25</span></div>
+        <?php foreach($info as $row): ?>
+        <div class="project-info-row">
+          <span><?= $row->key() ?>:</span>
+          <span><?= $row->value() ?></span>
+        </div>
+        <?php endforeach ?>
       </div>
-
-      qui soluta consectetur dolorum et quasi iusto illum vitae iusto incidunt impedit aliquid
-      iste
-      facere et veniam
-      atque reprehenderit quo magnam eos accusantium ut iusto voluptas adipisci iste ut et praesentium placeat quod
-      culpa
-      libero amet architecto alias hic sunt ea maxime quia perspiciatis rem inventore tempore incidunt vitae provident
-      rerum
-      sed nostrum sit consequuntur dolores adipisci unde maiores sit qui eos aut in est voluptatem saepe voluptas
-      dolor
-      impedit laborum quia quidem eaque veritatis dolorem animi ipsum veniam ut id unde at consectetur voluptatibus
-      quia
-      odit inventore excepturi perferendis perspiciatis impedit consequatur consectetur magni optio occaecati unde
-      aliquid
-      qui</div>
+      <?php endif ?>
+      <?= $page->text() ?>
+      </div>
     <div class="project-gallery">
     <?php foreach ($page->images() as $image): ?>
       <?php
@@ -66,9 +58,9 @@ $next = $page->next() ?? page('projekte')->children()->first();
           width="<? $newWidth ?>"
           height="<? $newHeight ?>"
         />
-        <figcaption>
-          © Image Credits
-        </figcaption>
+        <?php if ($credits = $image->credits()->value()): ?>
+        <figcaption>© <?= $credits ?></figcaption>
+        <?php endif ?>
       </figure>
     <?php endforeach; ?>
     </div>

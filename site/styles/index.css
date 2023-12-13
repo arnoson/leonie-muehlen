@@ -18,8 +18,8 @@
 }
 
 html {
-  /* font-size: 1.2em; */
   scrollbar-gutter: stable both-edges;
+  line-height: 1.3;
 }
 
 html,

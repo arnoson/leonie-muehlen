@@ -11,17 +11,24 @@
     }
   }
 
+  .header {
+    background-color: var(--bg);
+    z-index: 1;
+  }
+
   .list {
     padding: 0;
   }
 
   .list a {
+    display: block;
     text-decoration: none;
   }
 
   .list li {
     /* Make sure the scale happens from the 'real' center */
     width: fit-content;
+    will-change: transform;
 
     margin-inline: var(--gap);
     margin-bottom: var(--gap);

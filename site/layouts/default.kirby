@@ -1,5 +1,5 @@
 <?php
-$template ??= $page->intendedTemplate(); ?>
+$template ??= $page->template(); ?>
 
 <!DOCTYPE html>
 <html lang="de">

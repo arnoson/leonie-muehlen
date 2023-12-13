@@ -90,9 +90,11 @@
   .project-info {
     float: left;
     max-width: 24ch;
-    margin-bottom: 0.3em;
+    /* Make sure the first line of text and the info align (more or less) */
+    margin-block: calc(var(--text-md) - var(--text-sm));
     padding-right: var(--gap);
     padding-bottom: 0rem;
+
     font-size: var(--text-sm);
     text-align: right;
 

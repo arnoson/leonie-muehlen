@@ -1,6 +1,11 @@
 <layout:default>
-<snippet:menu />
 
-<main>
-  Text
-</main>
+<slot:header>
+  <snippet:menu />
+</slot:header>
+
+<slot>
+  <main>
+    <?= $page->main()->toBlocks() ?>
+  </main>
+</slot>
