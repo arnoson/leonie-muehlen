@@ -15,7 +15,7 @@ export default defineDeployConfig({
     'node_modules/',
     '^src/',
     '^public/media/',
-    '^content/',
+    // '^content/',
     '^storage/',
     '^storage/cache/',
     '^storage/sessions/',

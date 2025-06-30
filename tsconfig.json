@@ -3,7 +3,7 @@
     "strict": true,
     "target": "esnext",
     "module": "ESNext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "allowSyntheticDefaultImports": true,
     "types": ["vite/client"]
   }

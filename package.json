@@ -11,19 +11,19 @@
   },
   "devDependencies": {
     "@lehoczky/postcss-fluid": "^1.0.3",
-    "@prettier/plugin-php": "^0.21.0",
-    "@types/node": "^20.0.0",
-    "dotenv": "^16.3.1",
+    "@prettier/plugin-php": "^0.22.4",
+    "@types/node": "^22.0.0",
+    "dotenv": "^17.0.0",
     "only-branch": "^0.0.2",
-    "postcss-custom-media": "^10.0.2",
-    "postcss-nesting": "^12.0.1",
-    "prettier": "^3.0.0",
-    "vite-plugin-kirby": "^5.0.1",
-    "vite-plugin-kirby-template-sugar": "^0.3.0"
+    "postcss-custom-media": "^11.0.6",
+    "postcss-nesting": "^13.0.2",
+    "prettier": "^3.6.2",
+    "vite-plugin-kirby": "^5.6.0",
+    "vite-plugin-kirby-template-sugar": "^0.4.2"
   },
   "dependencies": {
     "@very-simple/components": "^0.6.0",
     "@very-simple/deploy": "^0.0.6",
-    "unlazy": "^0.10.2"
+    "unlazy": "^0.12.4"
   }
 }

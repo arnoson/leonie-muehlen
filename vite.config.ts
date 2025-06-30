@@ -1,22 +1,20 @@
 import postcssFluid from '@lehoczky/postcss-fluid'
+import { globSync } from 'node:fs'
 import { resolve } from 'node:path'
 import postcssCustomMedia from 'postcss-custom-media'
-import postcssNesting from 'postcss-nesting'
 import { defineConfig } from 'vite'
 import kirby from 'vite-plugin-kirby'
 import templateSugar from 'vite-plugin-kirby-template-sugar'
 
-const entries = [
-  'site/scripts/index.ts', // imports `index.css`
-  'site/templates/project.css',
-  'site/templates/project.ts',
-  'site/templates/home.css',
-  'site/templates/list.css',
-  'site/templates/default.css',
-]
+const input = globSync([
+  'src/scripts/index.ts',
+  'site/templates/*.{ts,css}',
+]).map((path) => resolve(process.cwd(), path))
 
 export default defineConfig(({ mode }) => ({
   root: 'site',
+
+  server: { cors: { origin: 'https://leonie-muehlen.ddev.site' } },
 
   base: mode === 'development' ? '/' : '/dist/',
   resolve: { alias: { '~': resolve(process.cwd(), './site') } },
@@ -26,7 +24,6 @@ export default defineConfig(({ mode }) => ({
     devSourcemap: true,
     postcss: {
       plugins: [
-        postcssNesting(),
         postcssCustomMedia(),
         postcssFluid({ min: '20rem', max: '75rem' }),
       ],
@@ -36,7 +33,7 @@ export default defineConfig(({ mode }) => ({
   build: {
     outDir: resolve(process.cwd(), 'public/dist'),
     emptyOutDir: true,
-    rollupOptions: { input: entries },
+    rollupOptions: { input },
   },
 
   plugins: [
