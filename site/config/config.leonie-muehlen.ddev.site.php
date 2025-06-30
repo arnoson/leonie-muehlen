@@ -1,4 +1,9 @@
-<?php return [
+<?php
+
+\Beebmx\KirbyEnv::load(dirname(__DIR__, 2), ".env.development");
+
+return [
   'debug' => true,
-  'cache' => ['enabled' => false]
+  'cache' => ['pages' => false],
+  'arnoson.kirby-deploy' => ['token' => env("TOKEN")],
 ];

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "74456e0d8f7e4afbe4f4c0ba39399841",
+    "content-hash": "b6518a8dfeda04b9c65bf90b0b50ebf8",
     "packages": [
         {
             "name": "arnoson/kirby-auto-srcset",
@@ -109,47 +109,35 @@
             "time": "2025-06-27T19:46:52+00:00"
         },
         {
-            "name": "bnomei/kirby3-dotenv",
+            "name": "beebmx/kirby-env",
             "version": "5.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/bnomei/kirby3-dotenv.git",
-                "reference": "fe5d63d9e1537a5d7f4668db0585ccd3d56596c9"
+                "url": "https://github.com/beebmx/kirby-env.git",
+                "reference": "f4ab5a0b9696476419606eee3a2625f21e724e87"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bnomei/kirby3-dotenv/zipball/fe5d63d9e1537a5d7f4668db0585ccd3d56596c9",
-                "reference": "fe5d63d9e1537a5d7f4668db0585ccd3d56596c9",
+                "url": "https://api.github.com/repos/beebmx/kirby-env/zipball/f4ab5a0b9696476419606eee3a2625f21e724e87",
+                "reference": "f4ab5a0b9696476419606eee3a2625f21e724e87",
                 "shasum": ""
             },
             "require": {
-                "getkirby/composer-installer": "^1.1",
-                "php": ">=8.2",
-                "vlucas/phpdotenv": "^5.3"
+                "getkirby/composer-installer": "^1.2",
+                "php": "^8.2",
+                "vlucas/phpdotenv": "^5.0"
             },
             "require-dev": {
-                "getkirby/cli": "^1.5",
-                "getkirby/cms": "^5.0.0-alpha.4",
-                "larastan/larastan": "^v3.0.0",
-                "laravel/pint": "^1.13",
-                "pestphp/pest": "^v3.5.1",
-                "spatie/ray": "^1.39"
-            },
-            "suggest": {
-                "bnomei/kirby3-janitor": "Use a Panel Button or PHP code to clear the cache",
-                "bnomei/kirby3-lapse": "For faster and automatic caching based on modification of Kirby Objects",
-                "bnomei/kirby3-security-headers": "CPS headers to make the the web a saver place. Sensible defaults with zero configuration."
+                "laravel/pint": "^1.0",
+                "pestphp/pest": "^3.0"
             },
             "type": "kirby-plugin",
-            "extra": {
-                "kirby-cms-path": "tests/kirby"
-            },
             "autoload": {
                 "files": [
-                    "global.php"
+                    "helpers.php"
                 ],
                 "psr-4": {
-                    "Bnomei\\": "classes/"
+                    "Beebmx\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -158,27 +146,26 @@
             ],
             "authors": [
                 {
-                    "name": "Bruno Meilick",
-                    "email": "b@bnomei.com"
+                    "name": "Fernando Gutierrez",
+                    "homepage": "https://beeb.mx"
                 }
             ],
-            "description": "Kirby Plugin for environment variables from .env",
+            "description": "Enable env variables to Kirby 3, 4, 5",
             "keywords": [
-                ".env",
                 "dotenv",
-                "dotenv-loader",
                 "env",
-                "enviroment",
-                "enviroment-variables",
                 "kirby",
-                "kirby-cms",
-                "kirby-plugin"
+                "kirby-plugin",
+                "kirby3",
+                "kirby4",
+                "kirby5",
+                "phpdotenv"
             ],
             "support": {
-                "issues": "https://github.com/bnomei/kirby3-dotenv/issues",
-                "source": "https://github.com/bnomei/kirby3-dotenv/tree/v5.0.0"
+                "issues": "https://github.com/beebmx/kirby-env/issues",
+                "source": "https://github.com/beebmx/kirby-env/tree/5.0.0"
             },
-            "time": "2024-11-27T15:09:28+00:00"
+            "time": "2025-06-19T17:03:09+00:00"
         },
         {
             "name": "bnomei/kirby3-janitor",
@@ -854,6 +841,59 @@
                 }
             ],
             "time": "2020-12-28T12:54:39+00:00"
+        },
+        {
+            "name": "getkirby/staticache",
+            "version": "2.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/getkirby/staticache.git",
+                "reference": "0713fba11aceec47136cf0c735e6c74e6546b8e9"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/getkirby/staticache/zipball/0713fba11aceec47136cf0c735e6c74e6546b8e9",
+                "reference": "0713fba11aceec47136cf0c735e6c74e6546b8e9",
+                "shasum": ""
+            },
+            "require": {
+                "getkirby/cms": "^3.8 || ^4.0 || ^5.0",
+                "getkirby/composer-installer": "^1.2"
+            },
+            "type": "kirby-plugin",
+            "extra": {
+                "installer-name": "staticache",
+                "kirby-cms-path": false
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Bastian Allgeier",
+                    "email": "bastian@getkirby.com",
+                    "homepage": "https://getkirby.com/plugins/getkirby"
+                },
+                {
+                    "name": "Lukas Bestle",
+                    "email": "lukas@getkirby.com",
+                    "homepage": "https://getkirby.com/plugins/getkirby"
+                }
+            ],
+            "description": "Static site performance on demand",
+            "homepage": "https://getkirby.com/plugins/getkirby/staticache",
+            "support": {
+                "issues": "https://github.com/getkirby/staticache/issues",
+                "source": "https://github.com/getkirby/staticache/tree/2.0.0"
+            },
+            "funding": [
+                {
+                    "url": "https://getkirby.com/buy",
+                    "type": "custom"
+                }
+            ],
+            "time": "2025-06-06T14:23:07+00:00"
         },
         {
             "name": "graham-campbell/result-type",

@@ -22,6 +22,13 @@ RewriteEngine on
 #
 # RewriteBase /
 
+# Staticache
+RewriteCond %{DOCUMENT_ROOT}/staticache/%{SERVER_NAME}/pages/%{REQUEST_URI}/index.html -f
+RewriteRule ^(.*) %{DOCUMENT_ROOT}/staticache/%{SERVER_NAME}/pages/%{REQUEST_URI}/index.html [END]
+
+RewriteCond %{DOCUMENT_ROOT}/staticache/%{SERVER_NAME}/pages/%{REQUEST_URI} -f
+RewriteRule ^(.*) %{DOCUMENT_ROOT}/staticache/%{SERVER_NAME}/pages/%{REQUEST_URI} [END]
+
 # force SSL (X-Forwarded-Proto is needed for DDEV)
 RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
@@ -49,6 +56,14 @@ RewriteRule ^(.*) index.php [L]
 
 # pass the Authorization header to PHP
 SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+
+# caching
+<IfModule mod_headers.c>
+# 1 year for assets
+<FilesMatch "\.(ico|jpg|jpeg|svg|webp|avif|gif|png|pdf|mp3|mp4|css|js)$">
+Header set Cache-Control "public, max-age=31536000, no-transform"
+</FilesMatch>
+</IfModule> 
 
 # compress text file responses
 <IfModule mod_deflate.c>

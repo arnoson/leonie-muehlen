@@ -8,7 +8,7 @@
   "explorer.fileNesting.enabled": true,
   "explorer.fileNesting.patterns": {
     "*.kirby": "${capture}.js, ${capture}.ts, ${capture}.css",
-    "vite.config.ts": "deploy.config.ts"
+    "vite.config.ts": "kirby-deploy.config.ts"
   },
   "cSpell.words": ["endsnippet"],
   "css.lint.validProperties": ["vector-effect"],

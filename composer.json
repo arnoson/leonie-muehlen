@@ -9,7 +9,8 @@
     "bnomei/kirby3-janitor": "^5.0",
     "sylvainjule/backups": "^1.0",
     "fabianmichael/kirby-meta": "^1.0",
-    "bnomei/kirby3-dotenv": "^5.0"
+    "beebmx/kirby-env": "^5.0",
+    "getkirby/staticache": "^2.0"
   },
   "config": {
     "optimize-autoloader": true,
