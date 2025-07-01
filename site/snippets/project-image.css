@@ -1,6 +1,10 @@
 @import '~/styles/props.css';
 
 @layer component {
+  .project-image a {
+    display: block;
+  }
+
   .project-image img {
     position: relative;
     display: block;

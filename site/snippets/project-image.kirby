@@ -29,7 +29,10 @@ $fullWidth = false;// !$isPortrait && probability(0.1);
   --padding-bottom-scale="<?= $paddingBottomScale ?>"
   --padding-left-scale="<?= $paddingLeftScale ?>"
 >
-  <a href="<?= $project->url() ?>">
-    <snippet:image $image class="project-image masonry-cell-content" />
+  <a
+    href="<?= $project->url() ?>"
+    aria-label="<?= $project->title() ?>"
+  >
+    <snippet:image $image $maxSize="<?= 2000 ?>" class="project-image masonry-cell-content" />
   </a>
 </div>

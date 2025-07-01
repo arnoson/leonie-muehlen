@@ -17,5 +17,5 @@
     "*.kirby": "php"
   },
   "CSSNavigation.activeHTMLFileExtensions": ["kirby", "php", "html"],
-  "intelephense.environment.phpVersion": "8.2"
+  "intelephense.environment.phpVersion": "8.3"
 }

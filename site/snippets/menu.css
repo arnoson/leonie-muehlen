@@ -31,4 +31,79 @@
     height: 1.1em;
     width: auto;
   }
+
+  @property --progress {
+    syntax: '<number>';
+    initial-value: 0;
+    inherits: true;
+  }
+
+  @keyframes forward {
+    from {
+      --progress: 0;
+    }
+    to {
+      --progress: 1;
+    }
+  }
+
+  @keyframes backward {
+    from {
+      --progress: 1;
+    }
+    to {
+      --progress: 0;
+    }
+  }
+
+  .menu-icon {
+    animation-duration: 200ms;
+    animation-fill-mode: forwards;
+    /* Page load could cause the animation to stutter, so we delay it a bit */
+    animation-delay: 200ms;
+  }
+
+  .menu-icon[data-variant='grid'] {
+    --progress: 1;
+    [data-animate='true'] & {
+      --progress: 0;
+      animation-name: forward;
+    }
+  }
+
+  .menu-icon[data-variant='list'] {
+    --progress: 0;
+    [data-animate='true'] & {
+      --progress: 1;
+      animation-name: backward;
+    }
+  }
+
+  .dot-1 {
+    translate: calc(0px + 0px * var(--progress))
+      calc(0px + 2.7px * var(--progress));
+  }
+  .dot-2 {
+    translate: calc(0px + 23.1px * var(--progress))
+      calc(0px - 5.7px * var(--progress));
+  }
+  .dot-3 {
+    translate: calc(0px + 5.1px * var(--progress))
+      calc(0px - 1.1px * var(--progress));
+  }
+  .bar-1 {
+    rotate: calc(0deg + -41deg * var(--progress));
+    translate: calc(0px + -2.5px * var(--progress))
+      calc(0px + 19.8px * var(--progress));
+  }
+  .bar-2 {
+    rotate: calc(0deg + 19.2deg * var(--progress));
+    translate: calc(0px + 0.4px * var(--progress))
+      calc(0px - 3.4px * var(--progress));
+  }
+  .bar-3 {
+    rotate: calc(0deg + -14.9deg * var(--progress));
+    translate: calc(0px + -2.4px * var(--progress))
+      calc(0px + 7.2px * var(--progress));
+  }
 }

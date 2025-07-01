@@ -7,13 +7,15 @@ $next = $page->next() ?? page('projekte')->children()->first();
 
 <slot:header>
   <nav class="project-menu">
-    <a class="close" href="<?= page('home')->url() ?>">
-      <svg viewBox="0 0 10 10">
-        <line x1="0" y1="0" x2="10" y2="10" />
-        <line x1="10" y1="0" x2="0" y2="10" />
+    <a class="close" href="<?= page('home')->url() ?>" aria-label="schließen">
+      <svg viewBox="0 0 10 10" aria-hidden="true" focusable="false">
+      <line x1="0" y1="0" x2="10" y2="10" />
+      <line x1="10" y1="0" x2="0" y2="10" />
       </svg>
     </a>
-    <a class="next" href="<?= $next->url() ?>">⟶</a>
+    <a class="next" href="<?= $next->url() ?>" aria-label="nächstes Projekt">
+      <span aria-hidden="true">⟶</span>
+    </a>
   </nav>
 </slot:header>
 
@@ -24,21 +26,13 @@ $next = $page->next() ?? page('projekte')->children()->first();
       <?= $page->title() ?>
     </h2>
     <div class="project-text">
-      <?php $info = $page->info()->toStructure() ?>
-      <?php if ($info->isNotEmpty()): ?>
-      <div class="project-info">
-        <?php foreach($info as $row): ?>
-        <div class="project-info-row">
-          <span><?= $row->key() ?>:</span>
-          <span><?= $row->value() ?></span>
-        </div>
-        <?php endforeach ?>
-      </div>
+      <?php if ($page->info()->isNotEmpty()): ?>
+      <div class="project-info"><?= $page->info()->inline() ?></div>
       <?php endif ?>
       <?= $page->text() ?>
       </div>
     <div class="project-gallery">
-    <?php foreach ($page->images() as $image): ?>
+    <?php foreach ($page->images()->sorted() as $image): ?>
       <?php
         $aspectRatio = $image->ratio();
         $maxWidth = $maxHeight = 500;

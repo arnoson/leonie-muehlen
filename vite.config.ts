@@ -7,7 +7,7 @@ import kirby from 'vite-plugin-kirby'
 import templateSugar from 'vite-plugin-kirby-template-sugar'
 
 const input = globSync([
-  'src/scripts/index.ts',
+  'site/scripts/index.ts',
   'site/templates/*.{ts,css}',
 ]).map((path) => resolve(process.cwd(), path))
 

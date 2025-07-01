@@ -7,20 +7,9 @@ sections:
       text:
         type: writer
       info:
-        type: structure
-        fields:
-          key:
-            type: text
-            label: Name
-            width: 1/2
-          value:
-            type: text
-            label: Wert
-            width: 1/2
-        default:
-          - key: Jahr
-          - key: Materialien
-          - key: Maße
+        type: writer
+        nodes: false
+        marks: false
   files:
     type: files
     label: Bilder

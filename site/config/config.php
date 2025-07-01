@@ -6,9 +6,11 @@ use Kirby\Cms\Page;
 
 return [
   'slugs' => 'de',
+  'smartypants' => true,
   'cache' => [
     'pages' => [
       'active' => true,
+      'ignore' => fn ($page) => $page->isHomePage(),
       'type'   => 'static',
       'root'   => 'staticache',
     ]

@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "arnoson/kirby-auto-srcset",
-            "version": "v2.0.0",
+            "version": "2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/arnoson/kirby-auto-srcset.git",
-                "reference": "d72b2f60ffb284eeff23a9a4b49a01eb77c2e846"
+                "reference": "c878594474bab53e5d49e6296fd94025cff3f191"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/arnoson/kirby-auto-srcset/zipball/d72b2f60ffb284eeff23a9a4b49a01eb77c2e846",
-                "reference": "d72b2f60ffb284eeff23a9a4b49a01eb77c2e846",
+                "url": "https://api.github.com/repos/arnoson/kirby-auto-srcset/zipball/c878594474bab53e5d49e6296fd94025cff3f191",
+                "reference": "c878594474bab53e5d49e6296fd94025cff3f191",
                 "shasum": ""
             },
             "require": {
@@ -28,12 +28,18 @@
             "license": [
                 "MIT"
             ],
+            "authors": [
+                {
+                    "name": "Arno Schlipf"
+                }
+            ],
             "description": "Generate image srcset automatically",
+            "homepage": "https://github.com/arnoson/kirby-auto-srcset",
             "support": {
                 "issues": "https://github.com/arnoson/kirby-auto-srcset/issues",
-                "source": "https://github.com/arnoson/kirby-auto-srcset/tree/v2.0.0"
+                "source": "https://github.com/arnoson/kirby-auto-srcset/tree/v2.0.1"
             },
-            "time": "2022-09-30T09:21:37+00:00"
+            "time": "2025-06-30T10:29:27+00:00"
         },
         {
             "name": "arnoson/kirby-template-sugar",

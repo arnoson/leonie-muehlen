@@ -8,17 +8,26 @@
         </a>
       </h1>
     </li>
-    <li class="menu-icon">
+    <li
+      class="menu-icon"
+      data-variant="<?= $page->intendedTemplate()->name() === 'list' ? 'grid' : 'list' ?>"
+    >
       <?php if ($page->intendedTemplate()->name() === 'list'): ?>
-        <a href="<?= $site->url() ?>">
-          <?= asset('assets/icons/grid-icon.svg')->read() ?>
-        </a>
-        <?php else: ?>
-        <a href="<?= $site->url() ?>/liste">
-        <?= asset('assets/icons/list-icon.svg')->read() ?>
-        </a>
+      <a href="<?= $site->url() ?>" aria-label="Projekte als Kacheln anzeigen">
+      <?php else: ?>
+      <a href="<?= $site->url() ?>/liste" aria-label="Projekte als Liste anzeigen">
       <?php endif; ?>
+        <svg xmlns="http://www.w3.org/2000/svg" width="42" height="40" viewBox="0 0 42 40" fill="none">
+          <path d="M8.76819 6.3999C8.76819 8.05676 7.42504 9.3999 5.76819 9.3999C4.11133 9.3999 2.76819 8.05676 2.76819 6.3999C2.76819 4.74305 4.11133 3.3999 5.76819 3.3999C7.42504 3.3999 8.76819 4.74305 8.76819 6.3999Z" fill="#FF4D2E" class="dot-1"/>
+          <path d="M5.76825 23C7.42511 23 8.76825 21.6568 8.76825 20C8.76825 18.3431 7.42511 17 5.76825 17C4.1114 17 2.76825 18.3431 2.76825 20C2.76825 21.6568 4.1114 23 5.76825 23Z" fill="#FF4D2E" class="dot-2"/>
+          <path d="M5.76819 36.6001C7.42504 36.6001 8.76819 35.257 8.76819 33.6001C8.76819 31.9432 7.42504 30.6001 5.76819 30.6001C4.11133 30.6001 2.76819 31.9432 2.76819 33.6001C2.76819 35.257 4.11133 36.6001 5.76819 36.6001Z" fill="#FF4D2E" class="dot-3"/>
+          <path d="M13.7067 4.8999H35.2317V7.8999H13.7067V4.8999Z" fill="#FF4D2E" class="bar-1"/>
+          <path d="M13.7067 18.5H35.2318V21.5H13.7067V18.5Z" fill="#FF4D2E" class="bar-2"/>
+          <path d="M13.7067 32.1001H35.2317V35.1001H13.7067V32.1001Z" fill="#FF4D2E" class="bar-3"/>
+        </svg>
+      </a>
     </li>
+    
     <?php foreach ($site->children()->listed() as $child): ?>
       <?php $class = $child->isActive() ? 'active' : ''; ?>
       <li>
@@ -28,4 +37,4 @@
       </li>
     <?php endforeach; ?>
   </ul>
-</nav>  
+</nav>

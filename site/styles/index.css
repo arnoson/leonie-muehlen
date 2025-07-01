@@ -10,6 +10,9 @@
 }
 
 :root {
+  --columns: 28;
+  --cell-size: 30px;
+
   --max-image-width: 15;
   --min-image-width: 5;
 
