@@ -25,4 +25,8 @@
   .privacy h2 {
     font-size: var(--text-md);
   }
+
+  .privacy h3 + p {
+    --flow-space: 0;
+  }
 }

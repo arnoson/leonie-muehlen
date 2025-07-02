@@ -66,8 +66,8 @@
   hr {
     border: none;
     height: 1px;
-    background-color: currentColor;
-    margin-block: 2rlh;
-    --flow-space: 2rlh;
+    background-color: var(--color);
+    margin-block: 1rlh;
+    --flow-space: 5rlh;
   }
 }
