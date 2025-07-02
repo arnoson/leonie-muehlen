@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b6518a8dfeda04b9c65bf90b0b50ebf8",
+    "content-hash": "1b37d0dc12453603aba279fd2f530a4f",
     "packages": [
         {
             "name": "arnoson/kirby-auto-srcset",
@@ -42,17 +42,50 @@
             "time": "2025-06-30T10:29:27+00:00"
         },
         {
-            "name": "arnoson/kirby-template-sugar",
-            "version": "0.4.2",
+            "name": "arnoson/kirby-deploy",
+            "version": "0.2.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/arnoson/kirby-template-sugar.git",
-                "reference": "fd9b3235a819a538cdb3093e2e908686b3facaf1"
+                "url": "https://github.com/arnoson/kirby-deploy.git",
+                "reference": "844229cf5d83126dc2927b15d43237f13e3a1546"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/arnoson/kirby-template-sugar/zipball/fd9b3235a819a538cdb3093e2e908686b3facaf1",
-                "reference": "fd9b3235a819a538cdb3093e2e908686b3facaf1",
+                "url": "https://api.github.com/repos/arnoson/kirby-deploy/zipball/844229cf5d83126dc2927b15d43237f13e3a1546",
+                "reference": "844229cf5d83126dc2927b15d43237f13e3a1546",
+                "shasum": ""
+            },
+            "require": {
+                "getkirby/composer-installer": "^1.2"
+            },
+            "type": "kirby-plugin",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Arno Schlipf"
+                }
+            ],
+            "support": {
+                "issues": "https://github.com/arnoson/kirby-deploy/issues",
+                "source": "https://github.com/arnoson/kirby-deploy/tree/v0.2.0"
+            },
+            "time": "2025-03-19T09:58:07+00:00"
+        },
+        {
+            "name": "arnoson/kirby-template-sugar",
+            "version": "0.4.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/arnoson/kirby-template-sugar.git",
+                "reference": "26750daa2583da1bda4b2994e96ebc4e22400520"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/arnoson/kirby-template-sugar/zipball/26750daa2583da1bda4b2994e96ebc4e22400520",
+                "reference": "26750daa2583da1bda4b2994e96ebc4e22400520",
                 "shasum": ""
             },
             "require": {
@@ -70,22 +103,22 @@
             ],
             "support": {
                 "issues": "https://github.com/arnoson/kirby-template-sugar/issues",
-                "source": "https://github.com/arnoson/kirby-template-sugar/tree/v0.4.2"
+                "source": "https://github.com/arnoson/kirby-template-sugar/tree/v0.4.3"
             },
-            "time": "2025-04-10T09:03:49+00:00"
+            "time": "2025-07-02T09:25:58+00:00"
         },
         {
             "name": "arnoson/kirby-vite",
-            "version": "5.6.0",
+            "version": "5.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/arnoson/kirby-vite.git",
-                "reference": "4e0c2f1b3d6cdda054ea16ef1be27ab2a8451705"
+                "reference": "dc90a0cb165db094ff0bc505c3b46fea5c351a77"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/arnoson/kirby-vite/zipball/4e0c2f1b3d6cdda054ea16ef1be27ab2a8451705",
-                "reference": "4e0c2f1b3d6cdda054ea16ef1be27ab2a8451705",
+                "url": "https://api.github.com/repos/arnoson/kirby-vite/zipball/dc90a0cb165db094ff0bc505c3b46fea5c351a77",
+                "reference": "dc90a0cb165db094ff0bc505c3b46fea5c351a77",
                 "shasum": ""
             },
             "require": {
@@ -110,9 +143,9 @@
             ],
             "support": {
                 "issues": "https://github.com/arnoson/kirby-vite/issues",
-                "source": "https://github.com/arnoson/kirby-vite/tree/v5.6.0"
+                "source": "https://github.com/arnoson/kirby-vite/tree/v5.6.1"
             },
-            "time": "2025-06-27T19:46:52+00:00"
+            "time": "2025-07-02T08:34:47+00:00"
         },
         {
             "name": "beebmx/kirby-env",

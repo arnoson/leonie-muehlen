@@ -64,6 +64,12 @@ $template ??= $page->template(); ?>
   </header>
   <?php endif; ?>
   <?= $slots->default() ?>
+  
+  <?php if($page->template()->name() !== 'info'): ?> 
+  <footer class="footer">
+    <a href="<?= page('info') ?>#datenschutz">Datenschutz</a>
+  </footer>
+  <?php endif ?>
 </body>
 
 </html>

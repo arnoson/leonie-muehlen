@@ -9,10 +9,11 @@
     --bg: floralwhite;
 
     /* Sizes */
-    --container: 1200px;
-    --header-padding-inline: fluid(1rem, 2rem);
-    --header-padding-block: fluid(0.85rem, 1.35rem);
+    /* --container: 1200px; */
+    --container: 70ch;
     --gap: fluid(1rem, 1.7rem);
+    --header-padding-block: fluid(0.85rem, 1.35rem);
+    --header-padding-inline: var(--gap);
 
     /* Transitions */
     --pop-out: scale 150ms ease-in-out;

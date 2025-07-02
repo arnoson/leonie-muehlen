@@ -9,3 +9,7 @@
 .justify-end {
   justify-content: flex-end;
 }
+
+.flow > * + * {
+  margin-top: var(--flow-space, 1rlh);
+}

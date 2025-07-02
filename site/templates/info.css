@@ -1,0 +1,28 @@
+@import '~/styles/props.css';
+@import '~/styles/media.css';
+
+@layer default {
+  main {
+    max-width: var(--container);
+    margin-inline: auto;
+    padding: var(--gap);
+  }
+
+  .header {
+    background-color: var(--bg);
+    z-index: 1;
+  }
+
+  .privacy {
+    font-size: var(--text-sm);
+    @media (width > 60ch) {
+      columns: 2;
+    }
+  }
+}
+
+@layer override {
+  .privacy h2 {
+    font-size: var(--text-md);
+  }
+}

@@ -8,4 +8,7 @@ export default defineConfig({
   user: process.env.FTP_USER!,
   password: process.env.FTP_PASSWORD!,
   token: process.env.TOKEN!,
+  url: process.env.URL!,
+  exclude: ['robots.txt'],
+  folderStructure: 'public',
 })

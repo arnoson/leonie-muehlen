@@ -5,7 +5,7 @@
 </slot:header>
 
 <slot>
-  <main>
+  <main class="flow flex-1">
     <?= $page->main()->toBlocks() ?>
   </main>
 </slot>

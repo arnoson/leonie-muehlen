@@ -2,9 +2,6 @@
 
 @layer default {
   main {
-    display: flex;
-    flex-direction: column;
-    gap: 1lh;
     max-width: var(--container);
     margin-inline: auto;
     padding: var(--gap);

@@ -1,0 +1,13 @@
+fields:
+  main:
+    type: blocks
+    label: Inhalt
+    fieldsets:
+      - heading
+      - text
+  privacy:
+    type: blocks
+    label: Datenschutz
+    fieldsets:
+      - heading
+      - text

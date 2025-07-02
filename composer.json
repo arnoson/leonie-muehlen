@@ -10,7 +10,8 @@
     "sylvainjule/backups": "^1.0",
     "fabianmichael/kirby-meta": "^1.0",
     "beebmx/kirby-env": "^5.0",
-    "getkirby/staticache": "^2.0"
+    "getkirby/staticache": "^2.0",
+    "arnoson/kirby-deploy": "^0.2.0"
   },
   "config": {
     "optimize-autoloader": true,
