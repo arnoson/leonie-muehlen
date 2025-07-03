@@ -14,6 +14,7 @@ $kirby = new Kirby\Cms\App([
     'layouts' => "$site/compiled/layouts",
 
     'storage' => ($storage = "$base/storage"),
+    'logs' => "$storage/logs",
     'accounts' => "$storage/accounts",
     'cache' => "$storage/cache",
     'sessions' => "$storage/sessions",

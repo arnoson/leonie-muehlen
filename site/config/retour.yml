@@ -1,0 +1,9 @@
+redirects:
+  - 
+    from: projekte
+    to: page://h0407MEnEfeAtSUk
+    status: 301
+    priority: true
+    comment: ""
+    creator: hallo@arno-schlipf.info
+    modifier: hallo@arno-schlipf.info

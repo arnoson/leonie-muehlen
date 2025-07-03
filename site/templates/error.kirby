@@ -1,0 +1,11 @@
+<layout:default>
+
+<slot:header>
+  <snippet:menu />
+</slot:header>
+
+<slot>
+  <main class="flow flex-1">
+    <?= $page->main()->toBlocks() ?>
+  </main>
+</slot>

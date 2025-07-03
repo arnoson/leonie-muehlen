@@ -10,11 +10,9 @@
   $images = [];
   $group = null;
 
-  // prettier-ignore
   foreach ($page->content()->images()->toFiles() as $image) {
     if ($group) {
       array_push($group, $image);
-      // prettier-ignore
     } elseif ($image->content()->group()->toBool()) {
       array_push($images, [$image]);
       $group = &$images[count($images) - 1];

@@ -1,8 +1,15 @@
 title: Projekte
 icon: list-bullet
+options:
+  preview: false
 
-sections:
-  pages:
-    type: pages
-    label: Projekte
-    template: project
+tabs:
+  content:
+    label: Inhalt
+    icon: document
+    sections:
+      pages:
+        type: pages
+        label: Projekte
+        template: project
+  seo: seo/page

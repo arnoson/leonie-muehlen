@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1b37d0dc12453603aba279fd2f530a4f",
+    "content-hash": "e63d542af9ae6c88649a0110837943df",
     "packages": [
         {
             "name": "arnoson/kirby-auto-srcset",
@@ -76,16 +76,16 @@
         },
         {
             "name": "arnoson/kirby-template-sugar",
-            "version": "0.4.3",
+            "version": "0.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/arnoson/kirby-template-sugar.git",
-                "reference": "26750daa2583da1bda4b2994e96ebc4e22400520"
+                "reference": "e3eb7221f63b3561cb24016c982473ffac193978"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/arnoson/kirby-template-sugar/zipball/26750daa2583da1bda4b2994e96ebc4e22400520",
-                "reference": "26750daa2583da1bda4b2994e96ebc4e22400520",
+                "url": "https://api.github.com/repos/arnoson/kirby-template-sugar/zipball/e3eb7221f63b3561cb24016c982473ffac193978",
+                "reference": "e3eb7221f63b3561cb24016c982473ffac193978",
                 "shasum": ""
             },
             "require": {
@@ -103,9 +103,9 @@
             ],
             "support": {
                 "issues": "https://github.com/arnoson/kirby-template-sugar/issues",
-                "source": "https://github.com/arnoson/kirby-template-sugar/tree/v0.4.3"
+                "source": "https://github.com/arnoson/kirby-template-sugar/tree/v0.4.4"
             },
-            "time": "2025-07-02T09:25:58+00:00"
+            "time": "2025-07-03T08:48:38+00:00"
         },
         {
             "name": "arnoson/kirby-vite",
@@ -474,34 +474,28 @@
             "time": "2024-09-19T14:15:21+00:00"
         },
         {
-            "name": "fabianmichael/kirby-meta",
-            "version": "1.0.2",
+            "name": "distantnative/retour-for-kirby",
+            "version": "5.5.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/fabianmichael/kirby-meta.git",
-                "reference": "be187e7c689473cfb2b03332c3b769ed1b3ae300"
+                "url": "https://github.com/distantnative/retour-for-kirby.git",
+                "reference": "42364a5271732f571dab93be788a9e5b99919448"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/fabianmichael/kirby-meta/zipball/be187e7c689473cfb2b03332c3b769ed1b3ae300",
-                "reference": "be187e7c689473cfb2b03332c3b769ed1b3ae300",
+                "url": "https://api.github.com/repos/distantnative/retour-for-kirby/zipball/42364a5271732f571dab93be788a9e5b99919448",
+                "reference": "42364a5271732f571dab93be788a9e5b99919448",
                 "shasum": ""
             },
             "require": {
-                "getkirby/composer-installer": "^1.2",
-                "php": ">=8.0.0"
-            },
-            "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.8"
+                "getkirby/cms": "^4.3.1 || ^5.0",
+                "getkirby/composer-installer": "^1.1",
+                "php": ">=8.1.0 <8.5.0"
             },
             "type": "kirby-plugin",
             "extra": {
-                "installer-name": "meta"
-            },
-            "autoload": {
-                "psr-4": {
-                    "FabianMichael\\Meta\\": "src/"
-                }
+                "installer-name": "retour",
+                "kirby-cms-path": false
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
@@ -509,32 +503,23 @@
             ],
             "authors": [
                 {
-                    "name": "Fabian Michael",
-                    "email": "hallo@fabianmichael.de"
+                    "name": "Nico Hoffmann",
+                    "email": "nico@getkirby.com"
                 }
             ],
-            "description": "Your all-in-one powerhouse for any SEO and metadata needs imaginable.",
-            "homepage": "https://github.com/fabianmichael/kirby-meta",
-            "keywords": [
-                "kirby3",
-                "kirby3-cms",
-                "kirby3-plugin",
-                "meta",
-                "metadata",
-                "panel",
-                "seo"
-            ],
+            "description": "Manage redirects and track 404s right from the Kirby CMS Panel",
+            "homepage": "https://distantnative.com/retour-for-kirby/",
             "support": {
-                "issues": "https://github.com/fabianmichael/kirby-meta/issues",
-                "source": "https://github.com/fabianmichael/kirby-meta/tree/1.0.2"
+                "issues": "https://github.com/distantnative/retour-for-kirby/issues",
+                "source": "https://github.com/distantnative/retour-for-kirby/tree/5.5.0"
             },
             "funding": [
                 {
-                    "url": "https://github.com/fabianmichael",
-                    "type": "github"
+                    "url": "https://paypal.me/distantnative",
+                    "type": "custom"
                 }
             ],
-            "time": "2024-01-19T12:53:45+00:00"
+            "time": "2025-04-03T19:59:37+00:00"
         },
         {
             "name": "fabianmichael/kirby-template-attributes",
@@ -2671,6 +2656,65 @@
             "time": "2025-04-04T10:10:33+00:00"
         },
         {
+            "name": "tobimori/kirby-seo",
+            "version": "2.0.0-alpha.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tobimori/kirby-seo.git",
+                "reference": "3c43837e1c39693d9f22ba34cf7d0cae263e84f6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tobimori/kirby-seo/zipball/3c43837e1c39693d9f22ba34cf7d0cae263e84f6",
+                "reference": "3c43837e1c39693d9f22ba34cf7d0cae263e84f6",
+                "shasum": ""
+            },
+            "require": {
+                "getkirby/composer-installer": "^1.2.1",
+                "php": ">=8.3.0"
+            },
+            "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3.48",
+                "getkirby/cms": "^5.0.0",
+                "spatie/schema-org": "^3.23"
+            },
+            "suggest": {
+                "spatie/schema-org": "Enable the Schema.org support"
+            },
+            "type": "kirby-plugin",
+            "extra": {
+                "kirby-cms-path": false
+            },
+            "autoload": {
+                "psr-4": {
+                    "tobimori\\Seo\\": "classes"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "proprietary"
+            ],
+            "authors": [
+                {
+                    "name": "Tobias Möritz",
+                    "email": "tobias@moeritz.io"
+                }
+            ],
+            "description": "The ultimate Kirby SEO toolkit",
+            "homepage": "https://github.com/tobimori/kirby-seo#readme",
+            "support": {
+                "issues": "https://github.com/tobimori/kirby-seo/issues",
+                "source": "https://github.com/tobimori/kirby-seo/tree/2.0.0-alpha.3"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/tobimori",
+                    "type": "github"
+                }
+            ],
+            "time": "2025-06-24T14:33:28+00:00"
+        },
+        {
             "name": "vlucas/phpdotenv",
             "version": "v5.6.2",
             "source": {
@@ -2758,7 +2802,9 @@
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {
+        "tobimori/kirby-seo": 15
+    },
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": [],

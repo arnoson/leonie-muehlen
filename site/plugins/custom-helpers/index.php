@@ -74,3 +74,18 @@ function rotatingChars(string $text) {
     )
   );
 }
+
+function obfuscateEmail(string $html) {
+  return preg_replace_callback('/<\s*a([^>]*)href="mailto:([^"]+)"([^>]*)>(.*?)<\s*\/\s*a>/', function($matches) {
+    $before = $matches[1];
+    $email = $matches[2];
+    $after = $matches[3];
+    $encoded = str_rot13($email);
+    return "<a $before $after data-mailto=\"$encoded\"><noscript> [enable javascript to see the email]</noscript></a>";
+  }, $html);
+}
+
+function extractParagraph(string $text) {
+  $paragraph = preg_match('/<p>(.*?)<\/p>/s', $text, $matches) ? strip_tags($matches[1]) : '';
+  return strip_tags($paragraph);
+}

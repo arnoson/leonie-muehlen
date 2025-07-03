@@ -19,10 +19,7 @@ $template ??= $page->template(); ?>
     content="<?= $template ?>"
   >
   <meta name="view-transition" content="same-origin" />
-  <title>
-    <?= $site->title() ?>
-    <?php if (!$page->isHomePage()) echo "– " . $page->title() ?>
-  </title>
+  <snippet:seo/head />
   
   <?= vite()->css('scripts/index.ts') ?>
   <?= vite()->js('scripts/index.ts', ['defer' => true]) ?>
@@ -70,6 +67,7 @@ $template ??= $page->template(); ?>
     <a href="<?= page('info') ?>#datenschutz">Datenschutz</a>
   </footer>
   <?php endif ?>
+  <snippet:seo/schemas />
 </body>
 
 </html>

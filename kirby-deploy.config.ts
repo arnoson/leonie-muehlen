@@ -11,4 +11,5 @@ export default defineConfig({
   url: process.env.URL!,
   exclude: ['robots.txt'],
   folderStructure: 'public',
+  lftpFlags: ['--no-perms'],
 })

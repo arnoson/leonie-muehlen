@@ -1,17 +1,22 @@
 title: Projekt
 
-sections:
-  fields:
-    type: fields
-    fields:
-      text:
-        type: writer
-      info:
-        type: writer
-        nodes: false
-        marks: false
-  files:
-    type: files
-    label: Bilder
-    layout: cards
-    template: project-image
+tabs:
+  content:
+    label: Inhalt
+    icon: document
+    sections:
+      fields:
+        type: fields
+        fields:
+          text:
+            type: writer
+          info:
+            type: writer
+            nodes: false
+            marks: false
+      files:
+        type: files
+        label: Bilder
+        layout: cards
+        template: project-image
+  seo: seo/page

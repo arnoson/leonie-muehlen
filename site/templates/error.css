@@ -1,0 +1,14 @@
+@import '~/styles/props.css';
+
+@layer default {
+  main {
+    max-width: var(--container);
+    margin-inline: auto;
+    padding: var(--gap);
+  }
+
+  .header {
+    background-color: var(--bg);
+    z-index: 1;
+  }
+}

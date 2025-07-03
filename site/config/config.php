@@ -7,6 +7,7 @@ use Kirby\Cms\Page;
 return [
   'slugs' => 'de',
   'smartypants' => true,
+
   'cache' => [
     'pages' => [
       'active' => true,
@@ -17,6 +18,13 @@ return [
   ],
 
   'arnoson.kirby-deploy' => ['token' => env("TOKEN")],
+
+  'distantnative.retour' => ['deleteAfter' => 1],
+
+  'tobimori.seo' => [
+    'lang' => 'de_DE',
+    'robots' => ['index' => true],
+  ],
 
   'routes' => [
     [

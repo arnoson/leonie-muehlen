@@ -8,6 +8,12 @@
     --color: hsl(9deg 100% 59%);
     --bg: floralwhite;
 
+    @media (prefers-contrast: more) {
+      .contrast {
+        --color: black;
+      }
+    }
+
     /* Sizes */
     /* --container: 1200px; */
     --container: 70ch;

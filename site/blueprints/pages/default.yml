@@ -1,7 +1,12 @@
-fields:
-  main:
-    type: blocks
+tabs:
+  content:
     label: Inhalt
-    fieldsets:
-      - heading
-      - text
+    icon: document
+    fields:
+      main:
+        type: blocks
+        label: Inhalt
+        fieldsets:
+          - heading
+          - text
+  seo: seo/page
