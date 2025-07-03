@@ -6,10 +6,10 @@
 
 <slot>
   <main class="flow">
-    <?= $page->main()->toBlocks() ?>
+    <?= obfuscateEmail($page->main()->toBlocks()) ?>
     <hr id="datenschutz">
     <div class="privacy flow">
-      <?= $page->privacy()->toBlocks() ?>
+      <?= obfuscateEmail($page->privacy()->toBlocks()) ?>
     </div>
   </main>
 </slot>

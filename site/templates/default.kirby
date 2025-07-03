@@ -6,6 +6,6 @@
 
 <slot>
   <main class="flow flex-1">
-    <?= $page->main()->toBlocks() ?>
+    <?= obfuscateEmail($page->main()->toBlocks()) ?>
   </main>
 </slot>

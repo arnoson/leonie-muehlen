@@ -63,6 +63,10 @@
     background-color: var(--color);
   }
 
+  a {
+    text-underline-offset: 0.12em;
+  }
+
   hr {
     border: none;
     height: 1px;

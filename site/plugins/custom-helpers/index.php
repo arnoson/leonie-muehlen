@@ -81,7 +81,7 @@ function obfuscateEmail(string $html) {
     $email = $matches[2];
     $after = $matches[3];
     $encoded = str_rot13($email);
-    return "<a $before $after data-mailto=\"$encoded\"><noscript> [enable javascript to see the email]</noscript></a>";
+    return "<a data-simple-component=\"mailto\" $before $after data-mailto=\"$encoded\"><noscript> [aktiviere JavaScript um die E-Mail Adresse zu sehen]</noscript></a>";
   }, $html);
 }
 
