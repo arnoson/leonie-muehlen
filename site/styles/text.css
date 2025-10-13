@@ -3,6 +3,7 @@
 @layer default {
   :root {
     /* Size */
+    --text-xs: 0.72rem;
     --text-sm: fluid(0.72rem, 0.84rem);
     --text-md: fluid(0.9rem, 1.2rem);
     --text-lg: 1.5rem;

@@ -27,6 +27,7 @@
     .footer {
       padding-block: var(--header-padding-block);
       padding-inline: var(--header-padding-inline);
+      padding-top: 4lh;
 
       a {
         text-decoration: none;

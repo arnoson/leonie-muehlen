@@ -21,10 +21,7 @@ return [
 
   'distantnative.retour' => ['deleteAfter' => 1],
 
-  'tobimori.seo' => [
-    'lang' => 'de_DE',
-    'robots' => ['index' => true],
-  ],
+  'tobimori.seo' => ['lang' => 'de_DE'],
 
   'routes' => [
     [

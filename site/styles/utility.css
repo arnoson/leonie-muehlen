@@ -1,15 +1,19 @@
-.flex {
-  display: flex;
-}
+@import './layers.css';
 
-.flex-1 {
-  flex: 1;
-}
+@layer default {
+  .flex {
+    display: flex;
+  }
 
-.justify-end {
-  justify-content: flex-end;
-}
+  .flex-1 {
+    flex: 1;
+  }
 
-.flow > * + * {
-  margin-top: var(--flow-space, 1rlh);
+  .justify-end {
+    justify-content: flex-end;
+  }
+
+  .flow > * + * {
+    margin-top: var(--flow-space, 1rlh);
+  }
 }

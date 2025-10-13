@@ -41,6 +41,10 @@
     }
   }
 
+  .project-title {
+    text-wrap: pretty;
+  }
+
   .project-info {
     font-size: var(--text-sm);
     margin-left: -1.2rem;

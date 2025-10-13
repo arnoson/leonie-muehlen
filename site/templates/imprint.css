@@ -22,6 +22,10 @@
 }
 
 @layer override {
+  .privacy {
+    margin-top: 4rlh;
+  }
+
   .privacy h2 {
     font-size: var(--text-md);
   }

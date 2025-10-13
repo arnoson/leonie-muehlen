@@ -7,8 +7,7 @@
 <slot>
   <main class="flow">
     <?= obfuscateEmail($page->main()->toBlocks()) ?>
-    <hr id="datenschutz">
-    <div class="privacy flow">
+    <div class="privacy flow" id="datenschutz">
       <?= obfuscateEmail($page->privacy()->toBlocks()) ?>
     </div>
   </main>
