@@ -106,13 +106,27 @@
   .project-gallery {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--gap);
+    column-gap: var(--gap);
 
     figcaption {
+      display: flex;
+      align-items: center;
+      justify-content: end;
       font-size: var(--text-xs);
-      margin-top: 0.2rem;
       margin-right: 0.2rem;
+      /* margin-top: 0.2rem;
+      margin-right: 0.2rem; */
       text-align: right;
+      min-height: var(--gap);
+
+      @media (--md) {
+        align-items: start;
+        margin-top: 0.2rem;
+      }
+    }
+
+    figure:not(:has(figcaption)) {
+      margin-bottom: var(--gap);
     }
   }
 }
