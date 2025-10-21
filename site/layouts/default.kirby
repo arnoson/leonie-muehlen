@@ -18,6 +18,9 @@ $template ??= $page->template(); ?>
     name="template"
     content="<?= $template ?>"
   >
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  
   <meta name="view-transition" content="same-origin" />
   <snippet:seo/head />
   

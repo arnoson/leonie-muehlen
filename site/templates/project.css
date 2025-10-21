@@ -1,5 +1,3 @@
-@import '~/styles/props.css';
-
 @layer default {
   :root {
     --close-size: 1.2rem;

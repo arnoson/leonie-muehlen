@@ -10,10 +10,12 @@
     "stage-no-build": "NODE_ENV=development kirby-deploy"
   },
   "devDependencies": {
+    "@csstools/postcss-global-data": "^3.1.0",
     "@lehoczky/postcss-fluid": "^1.0.3",
     "@prettier/plugin-php": "^0.22.4",
     "@types/node": "^22.0.0",
     "dotenv": "^17.0.0",
+    "fontaine": "^0.6.0",
     "kirby-deploy": "^0.2.0",
     "only-branch": "^0.0.2",
     "postcss-custom-media": "^11.0.6",

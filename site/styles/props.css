@@ -15,7 +15,6 @@
     }
 
     /* Sizes */
-    /* --container: 1200px; */
     --container: 70ch;
     --gap: fluid(1rem, 1.7rem);
     --header-padding-block: fluid(0.85rem, 1.35rem);

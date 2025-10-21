@@ -1,5 +1,3 @@
-@import '~/styles/props.css';
-
 @layer default {
   html:focus-within {
     scroll-behavior: smooth;

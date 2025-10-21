@@ -5,6 +5,8 @@ import postcssCustomMedia from 'postcss-custom-media'
 import { defineConfig } from 'vite'
 import kirby from 'vite-plugin-kirby'
 import templateSugar from 'vite-plugin-kirby-template-sugar'
+import { FontaineTransform } from 'fontaine'
+import postcssGlobalData from '@csstools/postcss-global-data'
 
 const input = globSync([
   'site/scripts/index.ts',
@@ -24,6 +26,7 @@ export default defineConfig(({ mode }) => ({
     devSourcemap: true,
     postcss: {
       plugins: [
+        postcssGlobalData({ files: ['site/styles/media.css'] }),
         postcssCustomMedia(),
         postcssFluid({ min: '20rem', max: '75rem' }),
       ],
@@ -39,5 +42,14 @@ export default defineConfig(({ mode }) => ({
   plugins: [
     kirby({ watch: false }),
     templateSugar('**/*.kirby', { outDir: 'compiled' }),
+    FontaineTransform.vite({
+      fallbacks: [
+        'BlinkMacSystemFont',
+        'Segoe UI',
+        'Helvetica Neue',
+        'Arial',
+        'Noto Sans',
+      ],
+    }),
   ],
 }))

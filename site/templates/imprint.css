@@ -1,6 +1,3 @@
-@import '~/styles/props.css';
-@import '~/styles/media.css';
-
 @layer default {
   main {
     max-width: var(--container);

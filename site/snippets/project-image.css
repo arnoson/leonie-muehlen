@@ -1,5 +1,3 @@
-@import '~/styles/props.css';
-
 @layer component {
   .project-image a {
     display: block;
