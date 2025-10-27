@@ -12,7 +12,8 @@
     "getkirby/staticache": "^2.0",
     "arnoson/kirby-deploy": "^0.2.0",
     "tobimori/kirby-seo": "^2.0.0-alpha.3",
-    "distantnative/retour-for-kirby": "^5.5"
+    "distantnative/retour-for-kirby": "^5.5",
+    "arnoson/kirby-stats": "1.0.0.beta-6"
   },
   "config": {
     "optimize-autoloader": true,

@@ -30,6 +30,8 @@ $template ??= $page->template(); ?>
   <?= vite()->css("templates/$template.css", try: true) ?>
   <?= vite()->js("templates/$template.ts", try: true) ?>
 
+  <?= js('assets/stats.js', ['defer']) ?>
+
   <script>
     const root = document.documentElement
 
