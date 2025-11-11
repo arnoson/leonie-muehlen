@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="40" viewBox="0 0 42 40" fill="none">
+  <style>
+    @keyframes dot-1-animation {
+      0% {
+        translate: 0px 2.7px;
+      }
+      30% {
+        translate: 0px 2.7px;
+      }
+      50% {
+        translate: 0px 0px;
+      }
+      80% {
+        translate: 0px 0px;
+      }
+      100% {
+        translate: 0px 2.7px;
+      }
+    }
+
+    @keyframes dot-2-animation {
+      0% {
+        translate: 23.1px -5.7px;
+      }
+      30% {
+        translate: 23.1px -5.7px;
+      }
+      50% {
+        translate: 0px 0px;
+      }
+      80% {
+        translate: 0px 0px;
+      }
+      100% {
+        translate: 23.1px -5.7px;
+      }
+    }
+
+    @keyframes dot-3-animation {
+      0% {
+        translate: 5.1px -1.1px;
+      }
+      30% {
+        translate: 5.1px -1.1px;
+      }
+      50% {
+        translate: 0px 0px;
+      }
+      80% {
+        translate: 0px 0px;
+      }
+      100% {
+        translate: 5.1px -1.1px;
+      }
+    }
+
+    @keyframes bar-1-animation {
+      0% {
+        rotate: -41deg;
+        translate: -2.5px 19.8px;
+      }
+      30% {
+        rotate: -41deg;
+        translate: -2.5px 19.8px;
+      }
+      50% {
+        rotate: 0deg;
+        translate: 0px 0px;
+      }
+      80% {
+        rotate: 0deg;
+        translate: 0px 0px;
+      }
+      100% {
+        rotate: -41deg;
+        translate: -2.5px 19.8px;
+      }
+    }
+
+    @keyframes bar-2-animation {
+      0% {
+        rotate: 19.2deg;
+        translate: 0.4px -3.4px;
+      }
+      30% {
+        rotate: 19.2deg;
+        translate: 0.4px -3.4px;
+      }
+      50% {
+        rotate: 0deg;
+        translate: 0px 0px;
+      }
+      80% {
+        rotate: 0deg;
+        translate: 0px 0px;
+      }
+      100% {
+        rotate: 19.2deg;
+        translate: 0.4px -3.4px;
+      }
+    }
+
+    @keyframes bar-3-animation {
+      0% {
+        rotate: -14.9deg;
+        translate: -2.4px 7.2px;
+      }
+      30% {
+        rotate: -14.9deg;
+        translate: -2.4px 7.2px;
+      }
+      50% {
+        rotate: 0deg;
+        translate: 0px 0px;
+      }
+      80% {
+        rotate: 0deg;
+        translate: 0px 0px;
+      }
+      100% {
+        rotate: -14.9deg;
+        translate: -2.4px 7.2px;
+      }
+    }    .dot-1 {
+      animation: dot-1-animation 5s ease-in-out infinite;
+    }
+    .dot-2 {
+      animation: dot-2-animation 5s ease-in-out infinite;
+    }
+    .dot-3 {
+      animation: dot-3-animation 5s ease-in-out infinite;
+    }
+    .bar-1 {
+      animation: bar-1-animation 5s ease-in-out infinite;
+    }
+    .bar-2 {
+      animation: bar-2-animation 5s ease-in-out infinite;
+    }
+    .bar-3 {
+      animation: bar-3-animation 5s ease-in-out infinite;
+    }
+  </style>
+
+  <path d="M8.76819 6.3999C8.76819 8.05676 7.42504 9.3999 5.76819 9.3999C4.11133 9.3999 2.76819 8.05676 2.76819 6.3999C2.76819 4.74305 4.11133 3.3999 5.76819 3.3999C7.42504 3.3999 8.76819 4.74305 8.76819 6.3999Z" fill="#FF4D2E" class="dot-1"/>
+  <path d="M5.76825 23C7.42511 23 8.76825 21.6568 8.76825 20C8.76825 18.3431 7.42511 17 5.76825 17C4.1114 17 2.76825 18.3431 2.76825 20C2.76825 21.6568 4.1114 23 5.76825 23Z" fill="#FF4D2E" class="dot-2"/>
+  <path d="M5.76819 36.6001C7.42504 36.6001 8.76819 35.257 8.76819 33.6001C8.76819 31.9432 7.42504 30.6001 5.76819 30.6001C4.11133 30.6001 2.76819 31.9432 2.76819 33.6001C2.76819 35.257 4.11133 36.6001 5.76819 36.6001Z" fill="#FF4D2E" class="dot-3"/>
+  <path d="M13.7067 4.8999H35.2317V7.8999H13.7067V4.8999Z" fill="#FF4D2E" class="bar-1"/>
+  <path d="M13.7067 18.5H35.2318V21.5H13.7067V18.5Z" fill="#FF4D2E" class="bar-2"/>
+  <path d="M13.7067 32.1001H35.2317V35.1001H13.7067V32.1001Z" fill="#FF4D2E" class="bar-3"/>
+</svg>
